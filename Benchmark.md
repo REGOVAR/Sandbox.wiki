@@ -1,37 +1,60 @@
-We did some benchmarks to choose the best technologies that fit to our needs
-
-
-Benchs resume
+Benchs goals
 --
+We did some benchmarks to choose the best technologies that fit to our needs :
+* strategy for the database storage : SQL vs No-SQL
+* database technology : PostgreSQL, MongoDB, SQLLite, ...
+* database connector : SQLAlchemy, Mongoengine, pgxx, ...
+* data model for the database
+* vcf file parser : pySAM, pyVCF, vcflib, ...
+
+
+
+Benchs conclusion
+--
+
+* **strategy for the database storage :** To be decide
+* **database technology :** To be decide
+* **database connector :** To be decide
+* **data model for the database:** To be decide
+* **vcf file parser :** pySAM is the faster parser we tried. It also very simple to use and use python.
+
+
+Doing these benchs helped us to choose the best technologies that fit to our needs but also highlight that our code that wraps the parsing of the vcf file done by pySAM is also strategic. In python, some operation are most costly than others. And as we are manipulating heavy file (some VCF files will be very heavy (> 1Go)), it's important to keep these optimisations in mind
+* [Python Speed](https://wiki.python.org/moin/PythonSpeed)
+* [Python Performance Tips](https://wiki.python.org/moin/PythonSpeed/PerformanceTips)
+
+
+***
+
 _VCF file Parser_
 
-| Name      | Techno       | Speed     | Friendly | Conclusion |
-| --------- | :----------: | --------- | -------- | :--------: |
-| pyVCF     |    python    |    **     | ***      |            |
-| pySAM     |    python    |    ***    | ***      | use it     |
-| vcflib    |     C++      |    *      | **       |            |
+| Name      | Techno       | Speed     | Friendly |
+| --------- | :----------: | --------- | -------- |
+| pyVCF     |    python    |    **     | ***      |
+| pySAM     |    python    |    ***    | ***      |
+| vcflib    |     C++      |    *      | **       |
 
 
 
 _Database_
 
-|  Techno        |  Strategy  | Conclusion   |
-| -------------- | ---------- | ------------ |
-| PostgreSQL 9.5 | Link (SQL) | __to be decide__ |
-| MongoDB        | NoSql      | __to be decide__ |
+|  Techno        |  Strategy  |
+| -------------- | ---------- |
+| PostgreSQL 9.5 | Link (SQL) and/or NoSql (JSON and ARRAY fields) |
+| MongoDB        | NoSql      |
 
 
 
 _ORM / DAL_
 
-|  Techno                     |  Speed     | Friendly | Conclusion |
-| --------------------------- | ---------- | -------- | ---------- |
-| SQLAlchemy (Postgres/Python) (ORM)| **   | *        | __to be decide__ |
-| SQLAlchemy (Postgres/Python) (raw)| ***  | ***      | __to be decide__ |
-| Mongoengine (MongoDB/Python)(ORM) | **   | ***      | __to be decide__ |
-| pgxx (Postgres/C++) (raw)         | ***  | ***      | __to be decide__ |
+|  Techno                     |  Speed     | Friendly |
+| --------------------------- | ---------- | -------- |
+| SQLAlchemy (Postgres/Python) (ORM)| **   | *        |
+| SQLAlchemy (Postgres/Python) (raw)| ***  | ***      |
+| Mongoengine (MongoDB/Python)(ORM) | **   | ***      |
+| pgxx (Postgres/C++) (raw)         | ***  | ***      |
 
-
+***
 Benchs statistics
 --
 
