@@ -12,7 +12,7 @@ Softwares
 * [ ] ERIS
 * [ ] EVA (old version free, web)
 * [ ] ExAM [ext link] (http://sourceforge.net/projects/exam-exome-analysis-and-mining/) (free)
-* [ ] Exomiser - [website](http://www.sanger.ac.uk/science/tools/exomiser)
+* [x] Exomiser - [website](http://www.sanger.ac.uk/science/tools/exomiser)
   - **Resume :** software to finds potential disease-causing variants from whole-exome or whole-genome sequencing data.
      * INPUTS : VCF
      * OUTPUTS : TSV, VCF
