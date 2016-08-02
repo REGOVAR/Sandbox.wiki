@@ -4,29 +4,29 @@ Once this state of the art done, we will decide which features and data that wil
 
 Softwares
 --
-[ ] Alamut visual (license fee)
-[ ] Alamut Batch (license fee)
-[ ] Annovar
-[ ] BAPT - [ext link](http://consortium-normand.baclesse.fr/index.php/Pr%C3%A9sentation_de_BAPT) (free)
-[ ] DNAstar (trial, license fee)
-[ ] ERIS
-[ ] EVA (old version free, web)
-[ ] ExAM [ext link] (http://sourceforge.net/projects/exam-exome-analysis-and-mining/) (free)
-[ ] Exomiser http://www.sanger.ac.uk/science/tools/exomiser (libre, Java)
-[ ] Galaxy (libre, web)
-[ ] Gemini (libre, console)
-[ ] GenoDiag (payant), test gratuit dispo (mail 02/2016)
-[ ] Genouest - [git](https://github.com/genouest) - [ext link](http://www.genouest.org/) (libre)
-[ ] KNIME (libre)
-[ ] Polyweb
-[ ] Taverne (libre)
-[ ] UCSC genome browser (libre, web)
-[ ] VarAFT [ext link] (http://varaft.eu/) (free)
-[ ] VaRank [ext link] (http://www.lbgi.fr/VaRank/) (free, mail 12/2015)
-[ ] Variant Analysis
-[ ] VariantTools (libre, console)
-[ ] VarSeq (mail Sacha 22/07/2016)
-[ ] wAnnovar 
+ [ ] Alamut visual (license fee)
+ [ ] Alamut Batch (license fee)
+ [ ] Annovar
+ [ ] BAPT - [ext link](http://consortium-normand.baclesse.fr/index.php/Pr%C3%A9sentation_de_BAPT) (free)
+ [ ] DNAstar (trial, license fee)
+ [ ] ERIS
+ [ ] EVA (old version free, web)
+ [ ] ExAM [ext link] (http://sourceforge.net/projects/exam-exome-analysis-and-mining/) (free)
+ [ ] Exomiser http://www.sanger.ac.uk/science/tools/exomiser (libre, Java)
+ [ ] Galaxy (libre, web)
+ [ ] Gemini (libre, console)
+ [ ] GenoDiag (payant), test gratuit dispo (mail 02/2016)
+ [ ] Genouest - [git](https://github.com/genouest) - [ext link](http://www.genouest.org/) (libre)
+ [ ] KNIME (libre)
+ [ ] Polyweb
+ [ ] Taverne (libre)
+ [ ] UCSC genome browser (libre, web)
+ [ ] VarAFT [ext link] (http://varaft.eu/) (free)
+ [ ] VaRank [ext link] (http://www.lbgi.fr/VaRank/) (free, mail 12/2015)
+ [ ] Variant Analysis
+ [ ] VariantTools (libre, console)
+ [ ] VarSeq (mail Sacha 22/07/2016)
+ [ ] wAnnovar 
 
 
 Prediction
