@@ -11,8 +11,8 @@ Softwares
 * [ ] DNAstar (trial, license fee)
 * [ ] ERIS
 * [ ] EVA (old version free, web)
-* [ ] ExAM [ext link] (http://sourceforge.net/projects/exam-exome-analysis-and-mining/) (free)
-* [x] Exomiser - [website](http://www.sanger.ac.uk/science/tools/exomiser)
+* [ ] [**ExAM**] (http://sourceforge.net/projects/exam-exome-analysis-and-mining/) (free)
+* [x] [**Exomiser**](http://www.sanger.ac.uk/science/tools/exomiser)
   - **Resume :** software to finds potential disease-causing variants from whole-exome or whole-genome sequencing data.
      * INPUTS : VCF
      * OUTPUTS : TSV, VCF
@@ -28,15 +28,15 @@ Softwares
 * [ ] Galaxy (libre, web)
 * [ ] Gemini (libre, console)
 * [ ] GenoDiag (payant), test gratuit dispo (mail 02/2016)
-* [ ] Genouest - [git](https://github.com/genouest) - [ext link](http://www.genouest.org/) (libre)
+* [ ] [**Genouest**](http://www.genouest.org/) - [git](https://github.com/genouest) (libre)
 * [ ] KNIME (libre)
 * [ ] Polyweb
 * [ ] Taverne (libre)
 * [ ] UCSC genome browser (libre, web)
-* [ ] VarAFT [ext link](http://varaft.eu/) (free)
-* [ ] VaRank [ext link](http://www.lbgi.fr/VaRank/) (free, mail 12/2015)
+* [ ] [**VarAFT**](http://varaft.eu/) (free)
+* [ ] [**VaRank**](http://www.lbgi.fr/VaRank/) (free, mail 12/2015)
 * [ ] Variant Analysis
-* [x] VariantTools - [website](http://varianttools.sourceforge.net/)
+* [x] [**VariantTools**](http://varianttools.sourceforge.net/)
   - **Resume :** software for the manipulation, annotation, selection, simulation, and analysis of variants
      * INPUTS : [Multiple](http://varianttools.sourceforge.net/Format/HomePage)
      * OUTPUTS : can export data in same formats supported in INPUTS
