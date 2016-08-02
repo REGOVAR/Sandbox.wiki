@@ -25,16 +25,16 @@ Softwares
 * [ ] VaRank [ext link](http://www.lbgi.fr/VaRank/) (free, mail 12/2015)
 * [ ] Variant Analysis
 * [x] VariantTools [website](http://varianttools.sourceforge.net/)
-* * **Resume :** software for the manipulation, annotation, selection, simulation, and analysis of variants
-* * **Pros :**
-* * * lot of [features](http://varianttools.sourceforge.net/#features)
-* * * work by project (ie: working several sample at the same time)
-* * * speed (once variant/vcf are imported in the database)
-* * * possibility to save intermediate state while filtering processe
-* * **Cons :**
-* * * not user friendly - _no GUI, only command line_
-* * * space consumming - _all db used for the analyse (like hg19) are imported on the user computer_
-* * * user alone - _no simple way to share work with other users, or to reuse filters set in another project_
+ * **Resume :** software for the manipulation, annotation, selection, simulation, and analysis of variants
+ * **Pros :**
+  * lot of [features](http://varianttools.sourceforge.net/#features)
+  * work by project (ie: working several sample at the same time)
+  * speed (once variant/vcf are imported in the database)
+  * possibility to save intermediate state while filtering processe
+ * **Cons :**
+  * not user friendly - _no GUI, only command line_
+  * space consumming - _all db used for the analyse (like hg19) are imported on the user computer_
+  * user alone - _no simple way to share work with other users, or to reuse filters set in another project_
 * [ ] VarSeq (mail Sacha 22/07/2016)
 * [ ] wAnnovar 
 
