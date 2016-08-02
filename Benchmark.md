@@ -30,9 +30,9 @@ _VCF file Parser_
 
 | Name      | Techno       | Speed     | Friendly |
 | --------- | :----------: | --------- | -------- |
-| pyVCF     |    python    |    **     | ***      |
-| pySAM     |    python    |    ***    | ***      |
-| vcflib    |     C++      |    *      | **       |
+| pyVCF     |    python    |    :star::star:          | :star::star::star:      |
+| pySAM     |    python    |    :star::star::star:    | :star::star::star:      |
+| vcflib    |     C++      |    :star:                | :star::star:            |
 
 
 
@@ -49,10 +49,10 @@ _ORM / DAL_
 
 |  Techno                     |  Speed     | Friendly |
 | --------------------------- | ---------- | -------- |
-| SQLAlchemy (Postgres/Python) (ORM)| **   | *        |
-| SQLAlchemy (Postgres/Python) (raw)| ***  | ***      |
-| Mongoengine (MongoDB/Python)(ORM) | **   | ***      |
-| pgxx (Postgres/C++) (raw)         | ***  | ***      |
+| SQLAlchemy (Postgres/Python) (ORM)| :star::star:        | :star:                  |
+| SQLAlchemy (Postgres/Python) (raw)| :star::star::star:  | :star::star::star:      |
+| Mongoengine (MongoDB/Python)(ORM) | :star::star:        | :star::star::star:      |
+| pgxx (Postgres/C++) (raw)         | :star::star::star:  | :star::star::star:      |
 
 ***
 Benchs statistics
