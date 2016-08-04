@@ -54,6 +54,25 @@ _ORM / DAL_
 | Mongoengine (MongoDB/Python)(ORM) | :star::star:        | :star::star::star:      |
 | pgxx (Postgres/C++) (raw)         | :star::star::star:  | :star::star::star:      |
 
+
+
+_Performance by config_
+* Req1 : Select **all distinct** variant
+* Req2 : Count variant by sample
+* Req3 : Select variant of sample 1, on the chromosome 5 and with an alt="A"
+* Req4 : How many sample using same variant
+* Req5 : By sample, compute ratio transition/transversion
+
+| Config |  Import vcf        |  DB size (MB)      | DB entries         | Req1 (s)           | Req2 (s)  | Req3 (s)           | Req4 (s)     | Req5 (s)     |
+| ------ | -----------------: | -----------------: | -----------------: | -----------------: | --------: | -----------------: | -----------: | -----------: |
+| 1      | :star::star::star: | :star::star::star: | :star::star::star: | :poop:             | :star:    | :star::star::star: | :poop:       | :star:       |
+| 2      | :star::star::star: | :star::star:       | :star::star:       | :star::star::star: | :star:    | :star::star::star: | :poop::poop: | :poop::poop: |
+| 3      | :star::star:       | :star::star::star: | :star::star:       | :star::star::star: | :star:    | :star::star:       | :poop::poop: | :poop:       |
+| 4      | _                  | _                  | :star::star:       | _                  | _         | _                  | _            | _            |
+
+
+
+
 ***
 Benchs statistics
 --
