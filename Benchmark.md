@@ -64,7 +64,7 @@ _Config n°1 (poc_006.py)_
 * Parsing with PySam on main thread
 * SQL query exec asynch on multithread
 
-| vcf file            |  Duration (s) |  DB size (MB) | DB entries    | Req 1 (s) | Req 2 (s) | Req 3 (s) | Req 4 (s) | Req 5 (s) |
+| vcf file            |  Duration (s) |  DB size (MB) | DB entries    | Req1 (s) | Req2 (s) | Req3 (s) | Req4 (s) | Req5 (s) |
 | ------------------- | ------------: | ------------: | ------------: | --------: | --------: | --------: | --------: | --------: |
 | WG1.vcf.gz 878.7Mo  | 747           | 2735          | 20676686      | 210       | 5         | 0.265     | 21        | 6         |
 | WG2.vcf.gz 936.6Mo  | 773           | 5665          | 42710407      | 498       | 10        | 0.389     | 41        | 12        |
