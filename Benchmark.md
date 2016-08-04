@@ -7,6 +7,7 @@ We did some benchmarks to choose the best technologies that fit to our needs :
 * data model for the database
 * vcf file parser : pySAM, pyVCF, vcflib, ...
 
+Note that this project is free and open source. Only free technology have been tested (sorry .NET, SQL Server, and others...).
 
 
 Benchs conclusion
@@ -59,6 +60,7 @@ _ORM / DAL_
 
 _Performance by config (Sample/Variant model)_
 4 different ways to store data have been tested.
+
 * Config :one: (poc 006)
    * Model : Sample & Variant
    * SQLAlchemy using raw sql query
