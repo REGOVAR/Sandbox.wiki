@@ -37,6 +37,8 @@ _VCF file Parser_
 
 
 
+***
+
 _Database_
 
 |  Techno        |  Strategy  |
@@ -44,6 +46,8 @@ _Database_
 | PostgreSQL 9.5 | Link (SQL) and/or NoSql (JSON and ARRAY fields) |
 | MongoDB        | NoSql      |
 
+
+***
 
 
 _ORM / DAL_
@@ -57,6 +61,8 @@ _ORM / DAL_
 
 
 
+
+***
 
 _Performance by config (Sample/Variant model)_
 
@@ -100,6 +106,10 @@ On this 4 config we monitored the execution of the following tasks :
 | :three: | :star::star:       | :star::star:       | :star::star::star: | :star:    | :star::star:       | :poop::poop: | :poop:       |
 | :four:  | _                  | :star::star::star: | _                  | _         | _                  | _            | _            |
 (see digital values in the Benchs statistics section below)
+
+
+***
+
 
 _Performance by config (Variant/Annotation model)_
 
@@ -174,6 +184,8 @@ _Config :four:_
 | WG4.vcf.gz 865.2Mo  | _             | _             | _             | _         | _         | _         | _         | _         |
 | WG5.vcf.gz 881.2Mo  | _             | _             | _             | _         | _         | _         | _         | _         |
 
+
+***
 
 
 
