@@ -28,11 +28,11 @@ Doing these benchs helped us to choose the best technologies that fit to our nee
 
 _VCF file Parser_
 
-| Name      | Techno       | Speed     | Friendly |
-| --------- | :----------: | --------- | -------- |
-| pyVCF     |    python    |    :star::star:          | :star::star::star:      |
-| pySAM     |    python    |    :star::star::star:    | :star::star::star:      |
-| vcflib    |     C++      |    :star:                | :star::star:            |
+| Name      | Techno       | Speed               | Friendly           |
+| --------- | :----------: | ------------------- | ------------------ |
+| pyVCF     | python       | :star::star:        | :star::star::star: |
+| pySAM     | python       | :star::star::star:  | :star::star::star: |
+| vcflib    | C++          | :star:              | :star::star:       |
 
 
 
@@ -64,10 +64,10 @@ _Config n°1 (poc_006.py)_
 * Parsing with PySam on main thread
 * SQL query exec asynch on multithread
 
-| vcf file              |  Duration (s) |  DB size (MB) | DB entries      | Req 1 (s) | Req 2 (s) | Req 3 (s) | Req 4 (s) | Req 5 (s) |
-| --------------------- | ------------: | ------------: | --------------: | --------: | --------: | --------: | --------: | --------: |
-| WG1.vcf.gz   | 747           | 2 735         | 20 676 686      | 210.161   | 5.043  | 0.265 | 21.468 | 6.029 |
-| WG2.vcf.gz   | 773           | 5 665         | 42 710 407      | 498.088   | 10.616 | 0.389 | 41.008 | 12.366 |
-| WG3.vcf.gz   | 748           | 8 542         | 63 368 679      | 806.312   | 15.528 | 0.577 | 373.498 | 18.396 |
-| WG4.vcf.gz   | 744           | 11 256        | 83 871 824      | 1 133.354 | 20.284 | 0.723 | 511.548 | 24.178 |
-| WG5.vcf.gz   | 782           | 14 024        | 104 450 307     | 1 494.771 | 25.669 | 2.268 | 641.11 | 30.162 |
+| vcf file            |  Duration (s) |  DB size (MB) | DB entries    | Req 1 (s) | Req 2 (s) | Req 3 (s) | Req 4 (s) | Req 5 (s) |
+| ------------------- | ------------: | ------------: | ------------: | --------: | --------: | --------: | --------: | --------: |
+| WG1.vcf.gz 878.7Mo  | 747           | 2735          | 20676686      | 210       | 5         | 0.265     | 21        | 6         |
+| WG2.vcf.gz 936.6Mo  | 773           | 5665          | 42710407      | 498       | 10        | 0.389     | 41        | 12        |
+| WG3.vcf.gz 879.7Mo  | 748           | 8542          | 63368679      | 806       | 15        | 0.577     | 373       | 18        |
+| WG4.vcf.gz 865.2Mo  | 744           | 11256         | 83871824      | 1133      | 20        | 0.723     | 511       | 24        |
+| WG5.vcf.gz 881.2Mo  | 782           | 14024         | 104450307     | 1494      | 25        | 2.268     | 641       | 30        |
