@@ -59,6 +59,7 @@ _ORM / DAL_
 
 
 _Performance by config (Sample/Variant model)_
+
 4 different ways to store data have been tested.
 
 * Config :one: (poc 006)
@@ -101,6 +102,7 @@ On this 4 config we monitored the execution of the following tasks :
 (see digital values in the Benchs statistics section below)
 
 _Performance by config (Variant/Annotation model)_
+
 We also tested 3 ways to do a simple "variant annotation" : For the 10000 first variants of the sample 1, retrieve the list of impacted genes (via [refGene](http://hgdownload.cse.ucsc.edu/goldenpath/hg19/database/refGene.txt.gz))
 * Req1 : Join done by comparing pos with txstart and txend
 * Req2 : Join done by using a precomputed range position field in refGene table
