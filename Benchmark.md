@@ -56,19 +56,57 @@ _ORM / DAL_
 
 
 
-_Performance by config_
-* Req1 : Select **all distinct** variant
-* Req2 : Count variant by sample
-* Req3 : Select variant of sample 1, on the chromosome 5 and with an alt="A"
-* Req4 : How many sample using same variant
-* Req5 : By sample, compute ratio transition/transversion
 
-| Config |  Import            |  DB size           | DB entries         | Req1               | Req2      | Req3               | Req4         | Req5         |
-| ------ | :----------------- | :----------------- | :----------------- | :----------------- | :-------- | :----------------- | :----------- | :----------- |
-| 1      | :star::star::star: | :star::star::star: | :star::star::star: | :poop:             | :star:    | :star::star::star: | :poop:       | :star:       |
-| 2      | :star::star::star: | :star::star:       | :star::star:       | :star::star::star: | :star:    | :star::star::star: | :poop::poop: | :poop::poop: |
-| 3      | :star::star:       | :star::star::star: | :star::star:       | :star::star::star: | :star:    | :star::star:       | :poop::poop: | :poop:       |
-| 4      | _                  | _                  | :star::star:       | _                  | _         | _                  | _            | _            |
+_Performance by config (Sample/Variant model)_
+4 different ways to store data have been tested.
+* Config :one: (poc 006)
+   * Model : Sample & Variant
+   * SQLAlchemy using raw sql query
+   * Parsing with PySam on main thread
+   * SQL query exec asynch on multithread
+* Config :two: (poc 007)
+	* Model : Sample & Variant & SampleVariant (id on chr, pos, ref, alt)
+	* SQLAlchemy using raw sql query
+	* Parsing with PySam on main thread
+	* SQL query exec asynch on multithread
+* Config :three: (poc 008)
+	* Model : Sample & Variant & SampleVariant (id on PK id)
+	* SQLAlchemy using raw sql query
+	* Parsing with PySam on main thread
+	* SQL query exec asynch on multithread
+* Config :four: (poc mongo)
+
+
+On this 4 config we monitored the execution of the following tasks :
+* Import : The import of heavy vcf file (whole genome in vcf.gz format ~ 1Go by file)
+* DB size/entries : the evolution of the size of the database after each import
+* The execution of several (big) queries :
+   * Req1 : Select **all distinct** variant
+   * Req2 : Count variant by sample
+   * Req3 : Select variant of sample 1, on the chromosome 5 and with an alt="A"
+   * Req4 : How many sample using same variant
+   * Req5 : By sample, compute ratio transition/transversion
+
+| Config  |  Import            |  DB size           | DB entries         | Req1               | Req2      | Req3               | Req4         | Req5         |
+| ------- | :----------------- | :----------------- | :----------------- | :----------------- | :-------- | :----------------- | :----------- | :----------- |
+| :one:   | :star::star::star: | :star::star::star: | :star::star::star: | :poop:             | :star:    | :star::star::star: | :poop:       | :star:       |
+| :two:   | :star::star::star: | :star::star:       | :star::star:       | :star::star::star: | :star:    | :star::star::star: | :poop::poop: | :poop::poop: |
+| :three: | :star::star:       | :star::star::star: | :star::star:       | :star::star::star: | :star:    | :star::star:       | :poop::poop: | :poop:       |
+| :four:  | _                  | _                  | :star::star:       | _                  | _         | _                  | _            | _            |
+
+
+_Performance by config (Variant/Annotation model)_
+We also tested 3 ways to do a simple "variant annotation" : For each variant of the sample 1, retrieve the list of impacted genes (via refGene)
+* Req1 : Join done by comparing pos with txstart and txend
+* Req2 : Join done by using a precomputed range position field in refGene table
+* Req3 : Annotation already precomputed in the variant table
+
+| Config  |  Req1              |  Req2              | Req3               |
+| ------- | :----------------- | :----------------- | :----------------- |
+| :one:   | :star::star::star: | :star::star::star: | _                  |
+| :two:   | :star::star::star: | :star::star:       | :star::star::star: |
+| :three: | :star::star:       | :star::star::star: | :star::star::star: |
+| :four:  | _                  | _                  | _                  |
 
 
 
@@ -77,11 +115,7 @@ _Performance by config_
 Benchs statistics
 --
 
-_Config n°1 (poc_006.py)_
-* Model : Sample & Variant
-* SQLAlchemy using raw sql query
-* Parsing with PySam on main thread
-* SQL query exec asynch on multithread
+_Config :one:_
 
 | vcf                 |  Duration (s) |  DB size (MB) | DB entries    | Req1 (s)  | Req2 (s)  | Req3 (s)  | Req4 (s)  | Req5 (s)  |
 | ------------------- | ------------: | ------------: | ------------: | --------: | --------: | --------: | --------: | --------: |
@@ -94,11 +128,7 @@ _Config n°1 (poc_006.py)_
 
 
 
-_Config n°2 (poc_007.py)_
-* Model : Sample & Variant & SampleVariant (id on chr, pos, ref, alt)
-* SQLAlchemy using raw sql query
-* Parsing with PySam on main thread
-* SQL query exec asynch on multithread
+_Config :two:_
 
 | Import          |  Duration (s) |  DB size (MB) | DB entries    | Req1 (s)  | Req2 (s)  | Req3 (s)  | Req4 (s)  | Req5 (s)  |
 | --------------- | ------------: | ------------: | ------------: | --------: | --------: | --------: | --------: | --------: |
@@ -111,11 +141,8 @@ _Config n°2 (poc_007.py)_
 
 
 
-_Config n°3 (poc_008.py)_
-* Model : Sample & Variant & SampleVariant (id on PK id)
-* SQLAlchemy using raw sql query
-* Parsing with PySam on main thread
-* SQL query exec asynch on multithread
+_Config :three:_
+
 
 | vcf                 |  Duration (s) |  DB size (MB) | DB entries    | Req1 (s)  | Req2 (s)  | Req3 (s)  | Req4 (s)  | Req5 (s)  |
 | ------------------- | ------------: | ------------: | ------------: | --------: | --------: | --------: | --------: | --------: |
