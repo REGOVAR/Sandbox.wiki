@@ -64,10 +64,78 @@ _Config n°1 (poc_006.py)_
 * Parsing with PySam on main thread
 * SQL query exec asynch on multithread
 
-| vcf file            |  Duration (s) |  DB size (MB) | DB entries    | Req1 (s) | Req2 (s) | Req3 (s) | Req4 (s) | Req5 (s) |
+| vcf                 |  Duration (s) |  DB size (MB) | DB entries    | Req1 (s)  | Req2 (s)  | Req3 (s)  | Req4 (s)  | Req5 (s)  |
 | ------------------- | ------------: | ------------: | ------------: | --------: | --------: | --------: | --------: | --------: |
 | WG1.vcf.gz 878.7Mo  | 747           | 2735          | 20676686      | 210       | 5         | 0.265     | 21        | 6         |
 | WG2.vcf.gz 936.6Mo  | 773           | 5665          | 42710407      | 498       | 10        | 0.389     | 41        | 12        |
 | WG3.vcf.gz 879.7Mo  | 748           | 8542          | 63368679      | 806       | 15        | 0.577     | 373       | 18        |
 | WG4.vcf.gz 865.2Mo  | 744           | 11256         | 83871824      | 1133      | 20        | 0.723     | 511       | 24        |
 | WG5.vcf.gz 881.2Mo  | 782           | 14024         | 104450307     | 1494      | 25        | 2.268     | 641       | 30        |
+
+
+
+
+_Config n°2 (poc_007.py)_
+* Model : Sample & Variant & SampleVariant (id on chr, pos, ref, alt)
+* SQLAlchemy using raw sql query
+* Parsing with PySam on main thread
+* SQL query exec asynch on multithread
+
+| vcf                 |  Duration (s) |  DB size (MB) | DB entries    | Req1 (s)  | Req2 (s)  | Req3 (s)  | Req4 (s)  | Req5 (s)  |
+| ------------------- | ------------: | ------------: | ------------: | --------: | --------: | --------: | --------: | --------: |
+| WG1.vcf.gz 878.7Mo  | 798           | 3932          | 27084510      | 0.5       | 4         | 0.17      | 101       | 100       |
+| WG2.vcf.gz 936.6Mo  | 853           | 7916          | 52291841      | 0.8       | 8         | 0.154     | 225       | 225       |
+| WG3.vcf.gz 879.7Mo  | 777           | 11326         | 74787990      | 0.9       | 12        | 0.323     | 327       | 341       |
+| WG4.vcf.gz 865.2Mo  | 789           | 14672         | 96656378      | 1.0       | 15        | 0.167     | 447       | 209       |
+| WG5.vcf.gz 881.2Mo  | 780           | 17309         | 118361298     | 1.1       | 19        | 0.49      | 564       | 262       |
+
+
+
+
+_Config n°3 (poc_008.py)_
+* Model : Sample & Variant & SampleVariant (id on PK id)
+* SQLAlchemy using raw sql query
+* Parsing with PySam on main thread
+* SQL query exec asynch on multithread
+
+| vcf                 |  Duration (s) |  DB size (MB) | DB entries    | Req1 (s)  | Req2 (s)  | Req3 (s)  | Req4 (s)  | Req5 (s)  |
+| ------------------- | ------------: | ------------: | ------------: | --------: | --------: | --------: | --------: | --------: |
+| WG1.vcf.gz 878.7Mo  | 1028          | 3327          | 27084510      | 0.5       | 4         | 3.5       | 135       | 14        |
+| WG2.vcf.gz 936.6Mo  | 943           | 6174          | 52291841      | 0.9       | 8         | 3.4       | 284       | 27        |
+| WG3.vcf.gz 879.7Mo  | 1155          | 8661          | 74787990      | 1.0       | 11        | 3.4       | 432       | 40        |
+| WG4.vcf.gz 865.2Mo  | 844           | 11059         | 96656378      | 2.3       | 16        | 26.4      | 579       | 48        |
+| WG5.vcf.gz 881.2Mo  | 853           | 13435         | 118361298     | 2.1       | 19        | 27.9      | 729       | 60        |
+
+
+
+
+_Config n°4 (poc_mongo.py)_
+* Model : Sample & Variant
+* SQLAlchemy using raw sql query
+* Parsing with PySam on main thread
+* SQL query exec asynch on multithread
+
+| vcf                 |  Duration (s) |  DB size (MB) | DB entries    | Req1 (s)  | Req2 (s)  | Req3 (s)  | Req4 (s)  | Req5 (s)  |
+| ------------------- | ------------: | ------------: | ------------: | --------: | --------: | --------: | --------: | --------: |
+| WG1.vcf.gz 878.7Mo  | _             | _             | _             | _         | _         | _         | _         | _         |
+| WG2.vcf.gz 936.6Mo  | _             | _             | _             | _         | _         | _         | _         | _         |
+| WG3.vcf.gz 879.7Mo  | _             | _             | _             | _         | _         | _         | _         | _         |
+| WG4.vcf.gz 865.2Mo  | _             | _             | _             | _         | _         | _         | _         | _         |
+| WG5.vcf.gz 881.2Mo  | _             | _             | _             | _         | _         | _         | _         | _         |
+
+
+
+
+_Config n°5 (poc_mongo.py)_
+* Model : Sample & Variant
+* SQLAlchemy using raw sql query
+* Parsing with PySam on main thread
+* SQL query exec asynch on multithread
+
+| vcf                 |  Duration (s) |  DB size (MB) | DB entries    | Req1 (s)  | Req2 (s)  | Req3 (s)  | Req4 (s)  | Req5 (s)  |
+| ------------------- | ------------: | ------------: | ------------: | --------: | --------: | --------: | --------: | --------: |
+| WG1.vcf.gz 878.7Mo  | _             | _             | _             | _         | _         | _         | _         | _         |
+| WG2.vcf.gz 936.6Mo  | _             | _             | _             | _         | _         | _         | _         | _         |
+| WG3.vcf.gz 879.7Mo  | _             | _             | _             | _         | _         | _         | _         | _         |
+| WG4.vcf.gz 865.2Mo  | _             | _             | _             | _         | _         | _         | _         | _         |
+| WG5.vcf.gz 881.2Mo  | _             | _             | _             | _         | _         | _         | _         | _         |
