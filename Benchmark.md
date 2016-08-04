@@ -90,12 +90,12 @@ On this 4 config we monitored the execution of the following tasks :
    * Req4 : How many sample using same variant
    * Req5 : By sample, compute ratio transition/transversion
 
-|   |  Import            |  DB size           | DB entries         | Req1               | Req2      | Req3               | Req4         | Req5         |
+|   |  Import            |  DB size/entries         | Req1               | Req2      | Req3               | Req4         | Req5         |
 | ------- | :----------------- | :----------------- | :----------------- | :----------------- | :-------- | :----------------- | :----------- | :----------- |
-| :one:   | :star::star::star: | :star::star::star: | :star::star::star: | :poop:             | :star:    | :star::star::star: | :poop:       | :star:       |
-| :two:   | :star::star::star: | :star::star:       | :star::star:       | :star::star::star: | :star:    | :star::star::star: | :poop::poop: | :poop::poop: |
-| :three: | :star::star:       | :star::star::star: | :star::star:       | :star::star::star: | :star:    | :star::star:       | :poop::poop: | :poop:       |
-| :four:  | _                  | _                  | :star::star:       | _                  | _         | _                  | _            | _            |
+| :one:   | :star::star::star: | :star::star::star: | :poop:             | :star:    | :star::star::star: | :poop:       | :star:       |
+| :two:   | :star::star:       | :star::star:       | :star::star::star: | :star:    | :star::star::star: | :poop::poop: | :poop::poop: |
+| :three: | :star::star:      | :star::star:       | :star::star::star: | :star:    | :star::star:       | :poop::poop: | :poop:       |
+| :four:  | _                 | :star::star:       | _                  | _         | _                  | _            | _            |
 
 
 _Performance by config (Variant/Annotation model)_
