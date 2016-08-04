@@ -90,38 +90,28 @@ On this 4 config we monitored the execution of the following tasks :
    * Req4 : How many sample using same variant
    * Req5 : By sample, compute ratio transition/transversion
 
-|   |  Import            |  DB size/entries         | Req1               | Req2      | Req3               | Req4         | Req5         |
-| ------- | :----------------- | :----------------- | :----------------- | :----------------- | :-------- | :----------------- | :----------- | :----------- |
+|         |  Import            |  DB size/entries   | Req1               | Req2      | Req3               | Req4         | Req5         |
+| ------- | :----------------- | :----------------- | :----------------- | :-------- | :----------------- | :----------- | :----------- |
 | :one:   | :star::star::star: | :star::star::star: | :poop:             | :star:    | :star::star::star: | :poop:       | :star:       |
 | :two:   | :star::star:       | :star::star:       | :star::star::star: | :star:    | :star::star::star: | :poop::poop: | :poop::poop: |
-| :three: | :star::star:      | :star::star:       | :star::star::star: | :star:    | :star::star:       | :poop::poop: | :poop:       |
-| :four:  | _                 | :star::star:       | _                  | _         | _                  | _            | _            |
-
+| :three: | :star::star:       | :star::star:       | :star::star::star: | :star:    | :star::star:       | :poop::poop: | :poop:       |
+| :four:  | _                  | :star::star::star: | _                  | _         | _                  | _            | _            |
+(see digital values in the Benchs statistics section below)
 
 _Performance by config (Variant/Annotation model)_
 We also tested 3 ways to do a simple "variant annotation" : For the 10000 first variants of the sample 1, retrieve the list of impacted genes (via refGene)
 * Req1 : Join done by comparing pos with txstart and txend
 * Req2 : Join done by using a precomputed range position field in refGene table
 * Req3 : Annotation already precomputed in the variant table
+(Note that there is no test for the config :four: as there is no need to "join" with No-SQL database like mongo)
 
 | Config  |  Req1        |  Req2        | Req3               |
 | ------- | :----------- | :----------- | :----------------- |
 | :one:   | :star::star: | :star::star: | :star::star::star: |
 | :two:   | :star::star: | :star::star: | :star::star::star: |
 | :three: | :star:       | :star::star: | :star::star::star: |
-| :four:  | _            | _            | _                  |
+(see digital values in the Benchs statistics section below)
 
-
-| Config          |  Req1 (s) |  Req2 (s) | Req3 (s)  |
-| --------------- | --------: | --------: | --------: |
-| :one: - 10000   | 16.2      | 10.6      | 0.2       |
-| :one: - 1000    | 1.1       | 0.8       | 0.05      |
-| :two: - 10000   | 16.3      | 10.8      | 0.2       |
-| :two: - 1000    | 1.0       | 0.7       | 0.05      |
-| :three: - 10000 | 22.6      | 9.5       | 0.3       |
-| :three: - 1000  | 1.6       | 0.7       | 0.05      |
-| :four: - 10000  | _         | _         | _         |
-| :four: - 1000   | _         | _         | _         |
 
 
 
@@ -180,3 +170,16 @@ _Config :four:_
 | WG4.vcf.gz 865.2Mo  | _             | _             | _             | _         | _         | _         | _         | _         |
 | WG5.vcf.gz 881.2Mo  | _             | _             | _             | _         | _         | _         | _         | _         |
 
+
+
+
+_Join strategies performances for annotations_
+
+| Config          |  Req1 (s) |  Req2 (s) | Req3 (s)  |
+| --------------- | --------: | --------: | --------: |
+| :one: - 10000   | 16.2      | 10.6      | 0.2       |
+| :one: - 1000    | 1.1       | 0.8       | 0.05      |
+| :two: - 10000   | 16.3      | 10.8      | 0.2       |
+| :two: - 1000    | 1.0       | 0.7       | 0.05      |
+| :three: - 10000 | 22.6      | 9.5       | 0.3       |
+| :three: - 1000  | 1.6       | 0.7       | 0.05      |
