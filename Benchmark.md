@@ -75,7 +75,10 @@ _Performance by config (Sample/Variant model)_
 	* Parsing with PySam on main thread
 	* SQL query exec asynch on multithread
 * Config :four: (poc mongo)
-
+	* Model : Sample & Variant
+	* SQLAlchemy using raw sql query
+	* Parsing with PySam on main thread
+	* SQL query exec asynch on multithread
 
 On this 4 config we monitored the execution of the following tasks :
 * Import : The import of heavy vcf file (whole genome in vcf.gz format ~ 1Go by file)
@@ -96,17 +99,29 @@ On this 4 config we monitored the execution of the following tasks :
 
 
 _Performance by config (Variant/Annotation model)_
-We also tested 3 ways to do a simple "variant annotation" : For each variant of the sample 1, retrieve the list of impacted genes (via refGene)
+We also tested 3 ways to do a simple "variant annotation" : For the 10000 first variants of the sample 1, retrieve the list of impacted genes (via refGene)
 * Req1 : Join done by comparing pos with txstart and txend
 * Req2 : Join done by using a precomputed range position field in refGene table
 * Req3 : Annotation already precomputed in the variant table
 
-| Config  |  Req1              |  Req2              | Req3               |
-| ------- | :----------------- | :----------------- | :----------------- |
-| :one:   | :star::star::star: | :star::star::star: | _                  |
-| :two:   | :star::star::star: | :star::star:       | :star::star::star: |
-| :three: | :star::star:       | :star::star::star: | :star::star::star: |
-| :four:  | _                  | _                  | _                  |
+| Config  |  Req1        |  Req2        | Req3               |
+| ------- | :----------- | :----------- | :----------------- |
+| :one:   | :star::star: | :star::star: | :star::star::star: |
+| :two:   | :star::star: | :star::star: | :star::star::star: |
+| :three: | :star:       | :star::star: | :star::star::star: |
+| :four:  | _            | _            | _                  |
+
+
+| Config          |  Req1 (s) |  Req2 (s) | Req3 (s)  |
+| --------------- | --------: | --------: | --------: |
+| :one: - 10000   | 16.2      | 10.6      | 0.2       |
+| :one: - 1000    | 1.1       | 0.8       | 0.05      |
+| :two: - 10000   | 16.3      | 10.8      | 0.2       |
+| :two: - 1000    | 1.0       | 0.7       | 0.05      |
+| :three: - 10000 | 22.6      | 9.5       | 0.3       |
+| :three: - 1000  | 1.6       | 0.7       | 0.05      |
+| :four: - 10000  | _         | _         | _         |
+| :four: - 1000   | _         | _         | _         |
 
 
 
@@ -155,11 +170,7 @@ _Config :three:_
 
 
 
-_Config n°4 (poc_mongo.py)_
-* Model : Sample & Variant
-* SQLAlchemy using raw sql query
-* Parsing with PySam on main thread
-* SQL query exec asynch on multithread
+_Config :four:_
 
 | vcf                 |  Duration (s) |  DB size (MB) | DB entries    | Req1 (s)  | Req2 (s)  | Req3 (s)  | Req4 (s)  | Req5 (s)  |
 | ------------------- | ------------: | ------------: | ------------: | --------: | --------: | --------: | --------: | --------: |
@@ -169,19 +180,3 @@ _Config n°4 (poc_mongo.py)_
 | WG4.vcf.gz 865.2Mo  | _             | _             | _             | _         | _         | _         | _         | _         |
 | WG5.vcf.gz 881.2Mo  | _             | _             | _             | _         | _         | _         | _         | _         |
 
-
-
-
-_Config n°5 (poc_mongo.py)_
-* Model : Sample & Variant
-* SQLAlchemy using raw sql query
-* Parsing with PySam on main thread
-* SQL query exec asynch on multithread
-
-| vcf                 |  Duration (s) |  DB size (MB) | DB entries    | Req1 (s)  | Req2 (s)  | Req3 (s)  | Req4 (s)  | Req5 (s)  |
-| ------------------- | ------------: | ------------: | ------------: | --------: | --------: | --------: | --------: | --------: |
-| WG1.vcf.gz 878.7Mo  | _             | _             | _             | _         | _         | _         | _         | _         |
-| WG2.vcf.gz 936.6Mo  | _             | _             | _             | _         | _         | _         | _         | _         |
-| WG3.vcf.gz 879.7Mo  | _             | _             | _             | _         | _         | _         | _         | _         |
-| WG4.vcf.gz 865.2Mo  | _             | _             | _             | _         | _         | _         | _         | _         |
-| WG5.vcf.gz 881.2Mo  | _             | _             | _             | _         | _         | _         | _         | _         |
