@@ -64,7 +64,7 @@ _Performance by config_
 * Req5 : By sample, compute ratio transition/transversion
 
 | Config |  Import vcf        |  DB size (MB)      | DB entries         | Req1 (s)           | Req2 (s)  | Req3 (s)           | Req4 (s)     | Req5 (s)     |
-| ------ | -----------------: | -----------------: | -----------------: | -----------------: | --------: | -----------------: | -----------: | -----------: |
+| ------ | :----------------- | :----------------- | :----------------- | :----------------- | :-------- | :----------------- | :----------- | :----------- |
 | 1      | :star::star::star: | :star::star::star: | :star::star::star: | :poop:             | :star:    | :star::star::star: | :poop:       | :star:       |
 | 2      | :star::star::star: | :star::star:       | :star::star:       | :star::star::star: | :star:    | :star::star::star: | :poop::poop: | :poop::poop: |
 | 3      | :star::star:       | :star::star::star: | :star::star:       | :star::star::star: | :star:    | :star::star:       | :poop::poop: | :poop:       |
