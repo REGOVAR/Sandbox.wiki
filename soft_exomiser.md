@@ -1,6 +1,7 @@
 Resume :
 ===
-Software to finds potential disease-causing variants from whole-exome or whole-genome sequencing data. Based on Jannovar and uses UCSC KnownGene
+Software to finds potential disease-causing variants from whole-exome or whole-genome sequencing data. Based on Jannovar and uses UCSC KnownGene.
+* [Website](http://www.sanger.ac.uk/science/tools/exomiser)
 * INPUTS : VCF
 * OUTPUTS : TSV, VCF
 * OS : Linux, Windows
@@ -27,3 +28,7 @@ Software to finds potential disease-causing variants from whole-exome or whole-g
 
 Screenshots
 ===
+
+![Exomiser shell](https://raw.githubusercontent.com/REGOVAR/REGOVAR/master/docs/state%20of%20the%20art/tools%20snapshots/exomiser-java-shell.png)
+
+![Exomiser online](https://raw.githubusercontent.com/REGOVAR/REGOVAR/master/docs/state%20of%20the%20art/tools%20snapshots/exomiser-online-result.png)
