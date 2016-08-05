@@ -1,6 +1,6 @@
 Resume :
 ===
-Software for the manipulation, annotation, selection, simulation, and analysis of variants.
+_Software for the manipulation, annotation, selection, simulation, and analysis of variants._
 * [Website](http://www.interactive-biosoftware.com/fr/alamut-visual/)
 * INPUTS : 
 * OUTPUTS : 
