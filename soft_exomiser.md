@@ -10,9 +10,9 @@ Software to finds potential disease-causing variants from whole-exome or whole-g
 <b>Pros:</b>
 <ul>
   <li>GNU AGPL (V3) - <i>ie. free to use, change, and share this software</i></li>
-  <li>use of <a href="http://www.human-phenotype-ontology.org/" target="_blanck">phenotype onthology (HPO) </a></li>
-  <li>a simplified online interface to test the tool <a href="http://www.sanger.ac.uk/resources/software/exomiser/submit/" target="_blanck">here</a></li>
-  <li>link result with external viewer like <a href="http://genome.ucsc.edu/cgi-bin/hgTracks?db=hg19&lastVirtModeType=default&lastVirtModeExtraState=&virtModeType=default&virtMode=0&nonVirtPosition=&position=chr3%3A100534855-100712334&hgsid=505861285_a6R6WDBQ55lr2bIVpkaU08J3DDsL" target="_blanck">genome.ucsc.edu</a> or <a href="http://www.ensembl.org/Homo_sapiens/Location/View?db=core;r=3:100885707-100886707;source=dbSNP;v=rs199740093;vdb=variation;vf=47867090" target="blanck">ensembl</a></li>
+  <li>use of <a href="http://www.human-phenotype-ontology.org/" target="_blank">phenotype onthology (HPO) </a></li>
+  <li>a simplified online interface to test the tool <a href="http://www.sanger.ac.uk/resources/software/exomiser/submit/" target="_blank">here</a></li>
+  <li>link result with external viewer like <a href="http://genome.ucsc.edu/cgi-bin/hgTracks?db=hg19&lastVirtModeType=default&lastVirtModeExtraState=&virtModeType=default&virtMode=0&nonVirtPosition=&position=chr3%3A100534855-100712334&hgsid=505861285_a6R6WDBQ55lr2bIVpkaU08J3DDsL" target="_blank">genome.ucsc.edu</a> or <a href="http://www.ensembl.org/Homo_sapiens/Location/View?db=core;r=3:100885707-100886707;source=dbSNP;v=rs199740093;vdb=variation;vf=47867090" target="blank">ensembl</a></li>
 </ul>
 </td><td valign="top">
 <b>Cons :</b>
