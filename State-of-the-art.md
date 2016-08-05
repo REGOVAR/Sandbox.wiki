@@ -12,19 +12,7 @@ Softwares
 * [ ] ERIS
 * [ ] EVA (old version free, web)
 * [ ] [**ExAM**] (http://sourceforge.net/projects/exam-exome-analysis-and-mining/) (free)
-* [x] [**Exomiser**](http://www.sanger.ac.uk/science/tools/exomiser)
-  - **Resume :** software to finds potential disease-causing variants from whole-exome or whole-genome sequencing data.
-     * INPUTS : VCF
-     * OUTPUTS : TSV, VCF
-  - **Pros :**
-     * GNU AGPL (V3) - _ie. free to use, change, and share this software_
-     * use of [phenotype onthology (HPO)](http://www.human-phenotype-ontology.org/) 
-     * a simplified online interface to test the tool [here](http://www.sanger.ac.uk/resources/software/exomiser/submit/) 
-  - **Cons :**
-     * not user friendly - _no GUI, only command line and "bash script" file to work_
-     * "one shot" - _no interactivity, run the command on the input file and basta_
-     * user alone - _no simple way to share work with other users, or to reuse filters set in another project_
-     * not for MacOS - _only available for Windows and Linux_
+* [x] [**Exomiser**](https://github.com/REGOVAR/REGOVAR/wiki/soft_exomiser)
 * [ ] Galaxy (libre, web)
 * [ ] Gemini (libre, console)
 * [ ] GenoDiag (payant), test gratuit dispo (mail 02/2016)
