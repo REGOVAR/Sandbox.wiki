@@ -1,12 +1,35 @@
 Here is a state of the art of genetic data analysis. In the context of Regovar project, we will focus mainly on variant analysis, prediction tools and on databases available.
 Once this state of the art done, we will decide which features and data that will be managed by Regovar.
 
+Resume
+===
+Below, as a resume of this state of the art, the list of all good ideas found by testing others tools, and also the list of all wrong thinks, and how we could avoid/fix it in regovar.
 
+
+Pros
+--
+* Open Source license and free to use;
+* Interactivity (Regovar shall be strong enougth to return result quickly);
+* Saving intermediate results while doing an analyse;
+* Using HPO to describe phenotype;
+* A simplified online demo to test Regovar.
+
+Cons
+--
+* No friendly user interface _=> Regovar shall propose a modern and ergonomic HMI;_
+* Space consuming _=> Regovar heavy client shall not need to dowload on the user computer heavy database like hg19 to work;_
+* "User alone" _=> Regovar shall have somthing like a hub or a library to allow user to share their analyses, merge/unify results;_
+* Not available for a given OS _=> Regovar heavy client shall be available on the 3 mains OS : Linux, Windows and Mac. Maybe a simplified application could be proposed for mobile phones._
+* 
+
+
+Summary of tested tools
+===
 Softwares
 --
-* [ ] Alamut visual (license fee)
-* [ ] Alamut Batch (license fee)
-* [ ] Annovar
+* [ ] [**Alamut visual**](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_visual) (license fee)
+* [ ] [**Alamut Batch**](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_batch) (license fee)
+* [ ] [**Annovar**](https://github.com/REGOVAR/REGOVAR/wiki/soft_annovar)
 * [ ] BAPT - [ext link](http://consortium-normand.baclesse.fr/index.php/Pr%C3%A9sentation_de_BAPT) (free)
 * [ ] DNAstar (trial, license fee)
 * [ ] ERIS
