@@ -16,22 +16,31 @@ Pros
 
 Cons
 --
-* No friendly user interface _=> Regovar shall propose a modern and ergonomic HMI;_
-* Space consuming _=> Regovar heavy client shall not need to dowload on the user computer heavy database like hg19 to work;_
-* "User alone" _=> Regovar shall have somthing like a hub or a library to allow user to share their analyses, merge/unify results;_
-* Not available for a given OS _=> Regovar heavy client shall be available on the 3 mains OS : Linux, Windows and Mac. Maybe a simplified application could be proposed for mobile phones._
-* 
+<ul>
+<li>No friendly user interface<br/>
+<i>Regovar shall propose a modern and ergonomic HMI;</i></li>
 
+<li>Space consuming <br/>
+<i>Regovar heavy client shall not need to dowload on the user computer heavy database like hg19 to work;</i></li>
+
+<li>"User alone" <br/> 
+<i>Regovar shall have somthing like a hub or a library to allow user to share their analyses, merge/unify results;</i></li>
+
+<li>Not available for a given OS <br/>
+<i>Regovar heavy client shall be available on the 3 mains OS : Linux, Windows and Mac.</i></li>
+</ul>
+
+***
 
 Summary of tested tools
 ===
 Softwares
 --
-* [ ] [**Alamut visual**](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_visual) (license fee)
-* [ ] [**Alamut Batch**](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_batch) (license fee)
-* [ ] [**Annovar**](https://github.com/REGOVAR/REGOVAR/wiki/soft_annovar)
-* [ ] BAPT - [ext link](http://consortium-normand.baclesse.fr/index.php/Pr%C3%A9sentation_de_BAPT) (free)
-* [ ] DNAstar (trial, license fee)
+* [ ] (SS) [**Alamut visual**](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_visual) (license fee)
+* [ ] (SS) [**Alamut Batch**](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_batch) (license fee)
+* [ ] (AS) [**Annovar**](https://github.com/REGOVAR/REGOVAR/wiki/soft_annovar)
+* [ ] (OG) [**BAPT**](https://github.com/REGOVAR/REGOVAR/wiki/soft_BAPT) (free)
+* [ ] (AS) [**DNAstar**](https://github.com/REGOVAR/REGOVAR/wiki/soft_dnastar) (trial, license fee)
 * [ ] ERIS
 * [ ] EVA (old version free, web)
 * [ ] [**ExAM**] (http://sourceforge.net/projects/exam-exome-analysis-and-mining/) (free)
