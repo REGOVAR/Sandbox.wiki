@@ -5,7 +5,7 @@ Welcome to the REGOVAR wiki
 **Preparation**
 * [ ] [State of the art](https://github.com/REGOVAR/REGOVAR/wiki/State-of-the-art) in Genomic analisis tools
 * [x] [Benchmarking](https://github.com/REGOVAR/REGOVAR/wiki/Benchmark) to choose database model and data parsing tools
-* [ ] Business requirements
+* [ ] [Business requirements](https://github.com/REGOVAR/REGOVAR/wiki/Business-requirements)
 
 
 
