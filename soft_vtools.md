@@ -1,6 +1,6 @@
 Resume :
 ===
-Software for the manipulation, annotation, selection, simulation, and analysis of variants
+_Software for the manipulation, annotation, selection, simulation, and analysis of variants._
 * [Website](http://varianttools.sourceforge.net/)
 * INPUTS : [Multiple](http://varianttools.sourceforge.net/Format/HomePage)
 * OUTPUTS : can export data in same formats supported in INPUTS
