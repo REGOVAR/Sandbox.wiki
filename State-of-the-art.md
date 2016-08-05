@@ -36,21 +36,7 @@ Softwares
 * [ ] [**VarAFT**](http://varaft.eu/) (free)
 * [ ] [**VaRank**](http://www.lbgi.fr/VaRank/) (free, mail 12/2015)
 * [ ] Variant Analysis
-* [x] [**VariantTools**](http://varianttools.sourceforge.net/)
-  - **Resume :** software for the manipulation, annotation, selection, simulation, and analysis of variants
-     * INPUTS : [Multiple](http://varianttools.sourceforge.net/Format/HomePage)
-     * OUTPUTS : can export data in same formats supported in INPUTS
-  - **Pros :**
-     * GNU Public License (V3) - _ie. free to use, change, and share this software_
-     * lot of [features](http://varianttools.sourceforge.net/#features)
-     * work by project - _ie. working several sample at the same time_
-     * speed - _once variant/vcf are imported in the database_
-     * possibility to save intermediate state while filtering processe
-  - **Cons :**
-     * not user friendly - _no GUI, only command line_
-     * space consumming - _all db used for the analyse (like hg19) are imported on the user computer_
-     * user alone - _no simple way to share work with other users, or to reuse filters set in another project_
-     * not for Windows - _only available for MacOS and Linux_
+* [x] [**VariantTools**](https://github.com/REGOVAR/REGOVAR/wiki/soft_vtools)
 * [ ] VarSeq (mail Sacha 22/07/2016)
 * [ ] wAnnovar 
 
