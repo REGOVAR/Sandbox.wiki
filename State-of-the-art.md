@@ -59,7 +59,7 @@ Softwares
 * [ ] Polyweb
 * [ ] Taverne (libre)
 * [ ] UCSC genome browser (libre, web)
-* [ ] [VarAFT](http://varaft.eu/) (free)
+* [x] [**VarAFT**](http://varaft.eu/) (free)
 * [ ] [VaRank](http://www.lbgi.fr/VaRank/) (free, mail 12/2015)
 * [ ] Variant Analysis
 * [x] [**VariantTools**](https://github.com/REGOVAR/REGOVAR/wiki/soft_vtools)
