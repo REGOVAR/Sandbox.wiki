@@ -42,9 +42,9 @@ Softwares
 --
 * [x] [~~Alamut visual~~](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_visual) (license fee)
 * [x] [**Alamut Batch**](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_batch) (license fee)
-* [ ] [**Annovar**](https://github.com/REGOVAR/REGOVAR/wiki/soft_annovar)
-* [ ] [**BAPT**](https://github.com/REGOVAR/REGOVAR/wiki/soft_BAPT) (free)
-* [ ] [**DNAstar**](https://github.com/REGOVAR/REGOVAR/wiki/soft_dnastar) (trial, license fee)
+* [ ] [Annovar](https://github.com/REGOVAR/REGOVAR/wiki/soft_annovar)
+* [ ] [BAPT](https://github.com/REGOVAR/REGOVAR/wiki/soft_BAPT) (free)
+* [ ] [DNAstar](https://github.com/REGOVAR/REGOVAR/wiki/soft_dnastar) (trial, license fee)
 * [ ] ERIS
 * [ ] EVA (old version free, web)
 * [ ] [**ExAM**] (http://sourceforge.net/projects/exam-exome-analysis-and-mining/) (free)
@@ -59,8 +59,8 @@ Softwares
 * [ ] Polyweb
 * [ ] Taverne (libre)
 * [ ] UCSC genome browser (libre, web)
-* [ ] [**VarAFT**](http://varaft.eu/) (free)
-* [ ] [**VaRank**](http://www.lbgi.fr/VaRank/) (free, mail 12/2015)
+* [ ] [VarAFT](http://varaft.eu/) (free)
+* [ ] [VaRank](http://www.lbgi.fr/VaRank/) (free, mail 12/2015)
 * [ ] Variant Analysis
 * [x] [**VariantTools**](https://github.com/REGOVAR/REGOVAR/wiki/soft_vtools)
 * [ ] VarSeq (mail Sacha 22/07/2016)
