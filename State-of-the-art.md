@@ -36,11 +36,11 @@ Summary of tested tools
 ===
 Softwares
 --
-* [ ] (SS) [**Alamut visual**](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_visual) (license fee)
-* [ ] (SS) [**Alamut Batch**](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_batch) (license fee)
-* [ ] (AS) [**Annovar**](https://github.com/REGOVAR/REGOVAR/wiki/soft_annovar)
-* [ ] (OG) [**BAPT**](https://github.com/REGOVAR/REGOVAR/wiki/soft_BAPT) (free)
-* [ ] (AS) [**DNAstar**](https://github.com/REGOVAR/REGOVAR/wiki/soft_dnastar) (trial, license fee)
+* [ ] [**Alamut visual**](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_visual) (license fee)
+* [ ] [**Alamut Batch**](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_batch) (license fee)
+* [ ] [**Annovar**](https://github.com/REGOVAR/REGOVAR/wiki/soft_annovar)
+* [ ] [**BAPT**](https://github.com/REGOVAR/REGOVAR/wiki/soft_BAPT) (free)
+* [ ] [**DNAstar**](https://github.com/REGOVAR/REGOVAR/wiki/soft_dnastar) (trial, license fee)
 * [ ] ERIS
 * [ ] EVA (old version free, web)
 * [ ] [**ExAM**] (http://sourceforge.net/projects/exam-exome-analysis-and-mining/) (free)
