@@ -38,7 +38,7 @@ Summary of tested tools
 ===
 Softwares
 --
-* [ ] [**Alamut visual**](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_visual) (license fee)
+* [x] [~~Alamut visual~~](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_visual) (license fee)
 * [x] [**Alamut Batch**](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_batch) (license fee)
 * [ ] [**Annovar**](https://github.com/REGOVAR/REGOVAR/wiki/soft_annovar)
 * [ ] [**BAPT**](https://github.com/REGOVAR/REGOVAR/wiki/soft_BAPT) (free)
