@@ -47,6 +47,7 @@ Softwares
 * [x] [**Exomiser**](https://github.com/REGOVAR/REGOVAR/wiki/soft_exomiser)
 * [ ] Galaxy (libre, web)
 * [ ] Gemini (libre, console)
+* [x] [**Gene.iobio**](https://github.com/REGOVAR/REGOVAR/wiki/soft_geneiobio)
 * [ ] GenoDiag (payant), test gratuit dispo (mail 02/2016)
 * [ ] [**Genouest**](http://www.genouest.org/) - [git](https://github.com/genouest) (libre)
 * [ ] KNIME (libre)
