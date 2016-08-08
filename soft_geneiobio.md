@@ -15,6 +15,7 @@ _gene.iobio is a web app for investigating potential disease-causing variants. T
   <li>Phenotype - <i>The application can select for you the genes that should be analyzed according to a given phenotype using <a href="http://phenolyzer.usc.edu/">Phenolyzer</a></i></li>
   <li>Visual resume - <i>Each analyzed gene have a "resume" with icones</i></li>
   <li>Gene description - <i>A description of the gene is provided</i></li>
+  <li>Free API + documentation - <i>Developpers can create their own app using the iobio api</li>
 </ul>
 </td><td valign="top">
 <b>Cons :</b>
