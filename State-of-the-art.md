@@ -15,6 +15,8 @@ Pros
 * Using [Phenolyzer](http://phenolyzer.usc.edu/) to return list of gene that should be checked
 * A simplified online demo to test Regovar.
 * Quick diagnostic's features (predifined set of genes and filters/annotation)
+* Bed regions filter
+* Server side computing (speed up analyses and save space for users)
 
 Cons
 --
