@@ -39,7 +39,7 @@ Summary of tested tools
 Softwares
 --
 * [ ] [**Alamut visual**](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_visual) (license fee)
-* [ ] [**Alamut Batch**](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_batch) (license fee)
+* [x] [**Alamut Batch**](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_batch) (license fee)
 * [ ] [**Annovar**](https://github.com/REGOVAR/REGOVAR/wiki/soft_annovar)
 * [ ] [**BAPT**](https://github.com/REGOVAR/REGOVAR/wiki/soft_BAPT) (free)
 * [ ] [**DNAstar**](https://github.com/REGOVAR/REGOVAR/wiki/soft_dnastar) (trial, license fee)
@@ -53,6 +53,7 @@ Softwares
 * [ ] GenoDiag (payant), test gratuit dispo (mail 02/2016)
 * [ ] [**Genouest**](http://www.genouest.org/) - [git](https://github.com/genouest) (libre)
 * [ ] KNIME (libre)
+* [ ] Nextgene
 * [ ] Polyweb
 * [ ] Taverne (libre)
 * [ ] UCSC genome browser (libre, web)
