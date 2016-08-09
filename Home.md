@@ -17,7 +17,7 @@ _This project aims to create an open source software for the analysis of genetic
    * [ ] Server
       * [ ] [Database model](https://github.com/REGOVAR/REGOVAR/wiki/Database-Model)
       * [ ] [REST API](https://github.com/REGOVAR/REGOVAR/wiki/API)
-      * [ ] [REST API](https://github.com/REGOVAR/REGOVAR/wiki/API)
+      * [ ] ...
    * [ ] End user applications
 
 
