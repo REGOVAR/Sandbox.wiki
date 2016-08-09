@@ -64,7 +64,7 @@ Softwares
 * [ ] Variant Analysis
 * [x] [**VariantTools**](https://github.com/REGOVAR/REGOVAR/wiki/soft_vtools)
 * [ ] VarSeq (mail Sacha 22/07/2016)
-* [ ] wAnnovar 
+* [x] [**wAnnovar **] (https://github.com/REGOVAR/REGOVAR/wiki/soft_wannovar)
 
 
 Prediction
