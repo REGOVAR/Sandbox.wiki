@@ -136,7 +136,7 @@ Benchs statistics
 
 _Config :one:_
 
-| vcf                 |  Duration (s) |  DB size (MB) | DB entries    | Req1 (s)  | Req2 (s)  | Req3 (s)  | Req4 (s)  | Req5 (s)  |
+| vcf                 |  Import (s)   |  DB size (MB) | DB entries    | Req1 (s)  | Req2 (s)  | Req3 (s)  | Req4 (s)  | Req5 (s)  |
 | ------------------- | ------------: | ------------: | ------------: | --------: | --------: | --------: | --------: | --------: |
 | WG1.vcf.gz 878.7Mo  | 747           | 2735          | 20676686      | 210       | 5         | 0.265     | 21        | 6         |
 | WG2.vcf.gz 936.6Mo  | 773           | 5665          | 42710407      | 498       | 10        | 0.389     | 41        | 12        |
@@ -149,7 +149,7 @@ _Config :one:_
 
 _Config :two:_
 
-| Import          |  Duration (s) |  DB size (MB) | DB entries    | Req1 (s)  | Req2 (s)  | Req3 (s)  | Req4 (s)  | Req5 (s)  |
+| vcf             |  Import (s)   |  DB size (MB) | DB entries    | Req1 (s)  | Req2 (s)  | Req3 (s)  | Req4 (s)  | Req5 (s)  |
 | --------------- | ------------: | ------------: | ------------: | --------: | --------: | --------: | --------: | --------: |
 | WG1.vcf.gz 878.7Mo  | 798           | 3932          | 27084510      | 0.5       | 4         | 0.17      | 101       | 100       |
 | WG2.vcf.gz 936.6Mo  | 853           | 7916          | 52291841      | 0.8       | 8         | 0.154     | 225       | 225       |
@@ -163,7 +163,7 @@ _Config :two:_
 _Config :three:_
 
 
-| vcf                 |  Duration (s) |  DB size (MB) | DB entries    | Req1 (s)  | Req2 (s)  | Req3 (s)  | Req4 (s)  | Req5 (s)  |
+| vcf                 |  Import (s)   |  DB size (MB) | DB entries    | Req1 (s)  | Req2 (s)  | Req3 (s)  | Req4 (s)  | Req5 (s)  |
 | ------------------- | ------------: | ------------: | ------------: | --------: | --------: | --------: | --------: | --------: |
 | WG1.vcf.gz 878.7Mo  | 1028          | 3327          | 27084510      | 0.5       | 4         | 3.5       | 135       | 14        |
 | WG2.vcf.gz 936.6Mo  | 943           | 6174          | 52291841      | 0.9       | 8         | 3.4       | 284       | 27        |
@@ -176,7 +176,7 @@ _Config :three:_
 
 _Config :four:_
 
-| vcf                 |  Duration (s) |  DB size (MB) | DB entries    | Req1 (s)  | Req2 (s)  | Req3 (s)  | Req4 (s)  | Req5 (s)  |
+| vcf                 |  Import (s)   |  DB size (MB) | DB entries    | Req1 (s)  | Req2 (s)  | Req3 (s)  | Req4 (s)  | Req5 (s)  |
 | ------------------- | ------------: | ------------: | ------------: | --------: | --------: | --------: | --------: | --------: |
 | WG1.vcf.gz 878.7Mo  | _             | _             | _             | _         | _         | _         | _         | _         |
 | WG2.vcf.gz 936.6Mo  | _             | _             | _             | _         | _         | _         | _         | _         |
