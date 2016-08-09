@@ -1,7 +1,7 @@
 Resume :
 ===
 _VarAFT (Variant Annotation and Filtering Tool) is a tool used to annotate and filtrate variant files. VarAFT allows for the comparison of several individuals and the collection of relevant information about the variations. A direct link to IGV is used to visualize the candidate variations in 'BAM' format._
-* [Website](http://consortium-normand.baclesse.fr/index.php/Pr%C3%A9sentation_de_BAPT)
+* [Website](http://varaft.eu/)
 * INPUTS : VCF, BAM
 * OUTPUTS : VarAFT format, Excel, 
 * OS : Windows, Linux, MacOS
