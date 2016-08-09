@@ -1,26 +1,26 @@
 Benchs goals
 --
-We did some benchmarks to choose the best technologies that fit to our needs :
-* strategy for the database storage : SQL vs No-SQL
-* database technology : PostgreSQL, MongoDB, SQLLite, ...
-* database connector : SQLAlchemy, Mongoengine, pgxx, ...
+We did some benchmarks to choose the best technologies that fit to our needs:
+* strategy for the database: SQL vs No-SQL
+* database technology: PostgreSQL, MongoDB, SQLLite...
+* database connector: SQLAlchemy, Mongoengine, pgxx...
 * data model for the database
-* vcf file parser : pySAM, pyVCF, vcflib, ...
+* vcf file parser: pySAM, pyVCF, vcflib...
 
-Note that this project is free and open source. Only free technology have been tested (sorry .NET, SQL Server, and others...).
+Note that this project is free and open source. Only free technology have been tested (sorry SQL Server and others...).
 
 
 Benchs conclusion
 --
 
-* **strategy for the database storage :** To be decide
-* **database technology :** To be decide
-* **database connector :** To be decide
-* **data model for the database:** To be decide
-* **vcf file parser :** pySAM is the faster parser we tried. It also very simple to use and use python.
+* **strategy for the database:** To be decided
+* **database technology:** To be decided
+* **database connector:** To be decided
+* **data model for the database:** To be decided
+* **vcf file parser:** pySAM is the faster parser we tried. It also very simple to use and use Python.
 
 
-Doing these benchs helped us to choose the best technologies that fit to our needs but also highlight that our code that wraps the parsing of the vcf file done by pySAM is also strategic. In python, some operation are most costly than others. And as we are manipulating heavy file (some VCF files will be very heavy (> 1Go)), it's important to keep these optimisations in mind
+Doing these benchs helped us to choose the best technologies that fit to our needs but also highlighted that our code that wraps the parsing of the vcf file done by pySAM is also strategic. In Python, some operations are more costly than others. And as we are manipulating heavy files (some VCF files will be very heavy (> 1Go)), it's important to keep these optimisations in mind.
 * [Python Speed](https://wiki.python.org/moin/PythonSpeed)
 * [Python Performance Tips](https://wiki.python.org/moin/PythonSpeed/PerformanceTips)
 
@@ -31,8 +31,8 @@ _VCF file Parser_
 
 | Name      | Techno       | Speed               | Friendly           |
 | --------- | :----------: | ------------------- | ------------------ |
-| pyVCF     | python       | :star::star:        | :star::star::star: |
-| pySAM     | python       | :star::star::star:  | :star::star::star: |
+| pyVCF     | Python       | :star::star:        | :star::star::star: |
+| pySAM     | Python       | :star::star::star:  | :star::star::star: |
 | vcflib    | C++          | :star:              | :star::star:       |
 
 
@@ -68,36 +68,36 @@ _Performance by config (Sample/Variant model)_
 
 4 different ways to store data have been tested.
 
-* Config :one: (poc 006)
-   * Model : Sample & Variant
+* Config :one: (poc pg 006)
+   * Model: Sample & Variant
    * SQLAlchemy using raw sql query
    * Parsing with PySam on main thread
    * SQL query exec asynch on multithread
-* Config :two: (poc 007)
-	* Model : Sample & Variant & SampleVariant (id on chr, pos, ref, alt)
+* Config :two: (poc pg 007)
+	* Model: Sample & Variant & SampleVariant (id on chr, pos, ref, alt)
 	* SQLAlchemy using raw sql query
 	* Parsing with PySam on main thread
 	* SQL query exec asynch on multithread
-* Config :three: (poc 008)
-	* Model : Sample & Variant & SampleVariant (id on PK id)
+* Config :three: (poc pg 008)
+	* Model: Sample & Variant & SampleVariant (id on PK id)
 	* SQLAlchemy using raw sql query
 	* Parsing with PySam on main thread
 	* SQL query exec asynch on multithread
 * Config :four: (poc mongo)
-	* Model : Sample & Variant
+	* Model: Sample & Variant
 	* SQLAlchemy using raw sql query
 	* Parsing with PySam on main thread
 	* SQL query exec asynch on multithread
 
 On this 4 config we monitored the execution of the following tasks :
-* Import : The import of heavy vcf file (whole genome in vcf.gz format ~ 1Go by file)
-* DB size/entries : the evolution of the size of the database after each import
-* The execution of several (big) queries :
-   * Req1 : Select **all distinct** variant
-   * Req2 : Count variant by sample
-   * Req3 : Select variant of sample 1, on the chromosome 5 and with an alt="A"
-   * Req4 : How many sample using same variant
-   * Req5 : By sample, compute ratio transition/transversion
+* Import: The import of heavy vcf file (whole genome in vcf.gz format ~ 1Go by file)
+* DB size/entries: the evolution of the size of the database after each import
+* The execution of several (big) queries:
+   * Req1: Select **all distinct** variant
+   * Req2: Count variant by sample
+   * Req3: Select variant of sample 1, on the chromosome 5 and with an alt="A"
+   * Req4: How many sample having same variant
+   * Req5: By sample, compute ratio transition/transversion
 
 |         |  Import            |  DB size/entries   | Req1               | Req2      | Req3               | Req4         | Req5         |
 | ------- | :----------------- | :----------------- | :----------------- | :-------- | :----------------- | :----------- | :----------- |
@@ -113,10 +113,10 @@ On this 4 config we monitored the execution of the following tasks :
 
 _Performance by config (Variant/Annotation model)_
 
-We also tested 3 ways to do a simple "variant annotation" : For the 10000 first variants of the sample 1, retrieve the list of impacted genes (via [refGene](http://hgdownload.cse.ucsc.edu/goldenpath/hg19/database/refGene.txt.gz))
-* Req1 : Join done by comparing pos with txstart and txend
-* Req2 : Join done by using a precomputed range position field in refGene table
-* Req3 : Annotation already precomputed in the variant table
+We also tested 3 ways to do a simple "variant annotation": for the 10000 first variants of the sample 1, retrieve the list of impacted genes (via [refGene](http://hgdownload.cse.ucsc.edu/goldenpath/hg19/database/refGene.txt.gz))
+* Req1: Join done by comparing pos with txstart and txend
+* Req2: Join done by using a precomputed range position field in refGene table
+* Req3: Annotation already precomputed in the variant table
 (Note that there is no test for the config :four: as there is no need to "join" with No-SQL database like mongo)
 
 | Config  |  Req1        |  Req2        | Req3               |
@@ -151,11 +151,11 @@ _Config :two:_
 
 | Import          |  Duration (s) |  DB size (MB) | DB entries    | Req1 (s)  | Req2 (s)  | Req3 (s)  | Req4 (s)  | Req5 (s)  |
 | --------------- | ------------: | ------------: | ------------: | --------: | --------: | --------: | --------: | --------: |
-| vcf.gz 878.7Mo  | 798           | 3932          | 27084510      | 0.5       | 4         | 0.17      | 101       | 100       |
-| vcf.gz 936.6Mo  | 853           | 7916          | 52291841      | 0.8       | 8         | 0.154     | 225       | 225       |
-| vcf.gz 879.7Mo  | 777           | 11326         | 74787990      | 0.9       | 12        | 0.323     | 327       | 341       |
-| vcf.gz 865.2Mo  | 789           | 14672         | 96656378      | 1.0       | 15        | 0.167     | 447       | 209       |
-| vcf.gz 881.2Mo  | 780           | 17309         | 118361298     | 1.1       | 19        | 0.49      | 564       | 262       |
+| WG1.vcf.gz 878.7Mo  | 798           | 3932          | 27084510      | 0.5       | 4         | 0.17      | 101       | 100       |
+| WG2.vcf.gz 936.6Mo  | 853           | 7916          | 52291841      | 0.8       | 8         | 0.154     | 225       | 225       |
+| WG3.vcf.gz 879.7Mo  | 777           | 11326         | 74787990      | 0.9       | 12        | 0.323     | 327       | 341       |
+| WG4.vcf.gz 865.2Mo  | 789           | 14672         | 96656378      | 1.0       | 15        | 0.167     | 447       | 209       |
+| WG5.vcf.gz 881.2Mo  | 780           | 17309         | 118361298     | 1.1       | 19        | 0.49      | 564       | 262       |
 
 
 
