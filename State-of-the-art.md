@@ -117,37 +117,43 @@ Prediction
 
 Databases
 --
-_Genes_ 
+###Genes
 
 * [ ] RefGene 
 * [ ] Gencode
 * [ ] UCSC Gene 
 
-_Variation_ 
+###Variation 
 * [ ] 1000 Genomes
 * [ ] dbSNP 
 * [ ] DGV 
 * [ ] ExAC
 * [ ] EVS
-_Phenotype & literature_
+
+###Phenotype & literature
 
 * [ ] OMIM
 * [ ] ClinVar
 * [ ] Cancer gene census
 * [ ] HGMD
-_Regulation_ 
+
+###Regulation
 
 * [ ] Encode 
 
-_Conservation_ 
+###Conservation
 
 * [ ] PhyloP
 * [ ] PhastCons 
 
-_Prediction_
+###Prediction
+
 * [ ] dbNSFP
 
-_Variants_
+
+
+
+_Variants
 * [ ] ?? Base de donnée cumulant les grandes cohortes d'exomes
 
 
