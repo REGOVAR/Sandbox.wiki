@@ -70,6 +70,7 @@ Softwares
 Prediction
 --
 
+
 <table>
 <tr><th>Name</th><th>Description</th><tr>
 <tr><td>CADD</td><td>
@@ -84,6 +85,7 @@ Prediction
 
 <tr><td valign="top"><b><a href="http://fathmm.biocompute.org.uk/">FATHMM</a></b></td><td><ul>
    <li>Functional Analysis through Hidden Markov Models</li>
+   <li>Predicting the functional consequences of non-synonymous single nucleotide variants (nsSNVs), and non-coding variants</li>
    <li>HMM trained on the <a href="http://www.hgmd.cf.ac.uk/ac/index.php">HGMD</a> database</li>
    <li>Free and open source, possibility to download and trained with our datasets</li>
 </ul></td></tr>
@@ -92,7 +94,9 @@ Prediction
    <li></li>
 </ul></td></tr>
 
-<tr><td valign="top">Human Splicing Finder</td><td><ul><li></li></ul></td></tr>
+<tr><td valign="top"><b><a href="http://www.umd.be/HSF3/">Human Splicing Finder</a></b></td><td><ul>
+   <li></li>
+</ul></td></tr>
 <tr><td valign="top">LRScore</td><td><ul><li></li></ul></td></tr>
 <tr><td valign="top">LRT</td><td><ul><li></li></ul></td></tr>
 <tr><td valign="top">Mutation Taster</td><td><ul><li></li></ul></td></tr>
