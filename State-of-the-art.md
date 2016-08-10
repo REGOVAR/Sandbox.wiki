@@ -74,8 +74,24 @@ Prediction
 <tr><th>Name</th><th>Description</th><tr>
 <tr><td>CADD</td><td>
 <ul><li></li></ul></td></tr>
-<tr><td valign="top">FATHMM</td><td><ul><li></li></ul></td></tr>
-<tr><td valign="top">GERP</td><td><ul><li></li></ul></td></tr>
+<tr><td valign="top"><b><a href="http://ibis.tau.ac.il/ssat/SpliceSiteFrame.htm>SSAT</a></b></td><td><ul>
+   <li>Algorithm (Shapiro and Senapathy)</li>
+   <li>Splicing site prediction</li>
+   <li>Primate and Rodents</li>
+   <li>Online tool</li>
+   <li>INPUT : FASTA</li>
+</ul></td></tr>
+
+<tr><td valign="top"><b><a href="http://fathmm.biocompute.org.uk/">FATHMM</a></b></td><td><ul>
+   <li>Functional Analysis through Hidden Markov Models</li>
+   <li>HMM trained on the <a href="http://www.hgmd.cf.ac.uk/ac/index.php">HGMD</a> database</li>
+   <li>Free and open source, possibility to download and trained with our datasets</li>
+</ul></td></tr>
+
+<tr><td valign="top"><b><a href="http://mendel.stanford.edu/SidowLab/downloads/gerp/">GERP</a></b></td><td><ul>
+   <li></li>
+</ul></td></tr>
+
 <tr><td valign="top">Human Splicing Finder</td><td><ul><li></li></ul></td></tr>
 <tr><td valign="top">LRScore</td><td><ul><li></li></ul></td></tr>
 <tr><td valign="top">LRT</td><td><ul><li></li></ul></td></tr>
