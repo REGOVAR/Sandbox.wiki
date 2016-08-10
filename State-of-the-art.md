@@ -69,7 +69,7 @@ Prediction tools
 
 * [ ] CADD
 * [x] [**SSAT**](http://ibis.tau.ac.il/ssat/SpliceSiteFrame.htm) - Online tool to predict splicing sites (Shapiro and Senapathy Algorithm)
-* [x] [**FATHMM**](http://fathmm.biocompute.org.uk/) - Predicting the functional consequences of non-synonymous single nucleotide variants (nsSNVs), and non-coding variants. HMM trained on the [HGMD]. Free and open source, possibility to download and trained with our datasets(http://www.hgmd.cf.ac.uk/ac/index.php) database;
+* [x] [**FATHMM**](http://fathmm.biocompute.org.uk/) - Predicting the functional consequences of non-synonymous single nucleotide variants (nsSNVs), and non-coding variants. HMM trained on the [HGMD](http://www.hgmd.cf.ac.uk/ac/index.php). Free and open source, possibility to download and trained with our datasets database;
 * [ ] [**GERP**](http://mendel.stanford.edu/SidowLab/downloads/gerp/)
 * [ ] [**Human Splicing Finder**](http://www.umd.be/HSF3/)
 * [ ] LRScore
@@ -92,35 +92,34 @@ Databases
 ===
 
 ###Genes
-* [x] [RefGen](http://ucscbrowser.genap.ca/cgi-bin/hgTables?hgsid=7474_TguneC5qhYKxDwJ1WJ3XiiTSRbCd&hgta_doSchemaDb=hg19&hgta_doSchemaTable=refGene) - _list of know transcriptions_
-* [ ] [Gencode](http://www.gencodegenes.org/about.html)
-* [ ] UCSC Gene 
+* [x] [RefGen](http://ucscbrowser.genap.ca/cgi-bin/hgTables?hgsid=7474_TguneC5qhYKxDwJ1WJ3XiiTSRbCd&hgta_doSchemaDb=hg19&hgta_doSchemaTable=refGene) - _list of know transcriptions;_
+* [x] [Gencode](http://www.gencodegenes.org/about.html) - _sub-project of the ENCODE; enhanced human genom database, including protein-coding loci with alternatively splices variants, non-coding loci and pseudogenes;_
+* [ ] [**UCSC Gene**](https://genome.ucsc.edu/cgi-bin/hgTables) - _online browser which allow to find description and download severeal of the best known databases._
 
 ###Variation 
-* [x] [**1000 Genomes**](http://www.1000genomes.org/data) - _2500 genoms (vcf files)_
-* [x] [**dbNSFP**](https://sites.google.com/site/jpopgen/dbNSFP) - _variants database that compiles for each variant several informations (prediction score, conservation score, ...)_
-* [x] [**dbSNP**](http://www.ncbi.nlm.nih.gov/SNP/index.html) - _SNP variants database_
-* [ ] DGV 
-* [x] [**ExAC**](http://exac.broadinstitute.org/about) - _variants databases aggregation with additional information like population frequencies_
-* [ ] EVS
+* [x] [**1000 Genomes**](http://www.1000genomes.org/data) - _2500 genoms (vcf files);_
+* [x] [**dbSNP**](http://www.ncbi.nlm.nih.gov/SNP/index.html) - _SNP variants database;_
+* [x] [**DGV**](http://dgv.tcag.ca/dgv/app/home) - _curated catalogue of human genomic structural variation;_ 
+* [x] [**ExAC**](http://exac.broadinstitute.org/about) - _variants databases aggregation with additional information like population frequencies;_
+* [x] [**EVS**](http://evs.gs.washington.edu/EVS/) - _Exome Variant Server; genes mutatation contributing to heart, lung and blood disorders._
+
 
 ###Phenotype & literature
+* [x] [**OMIM**](http://www.omim.org/) - _associated variant has Mendelian diseases;_
+* [x] [**ClinVar**](http://www.ncbi.nlm.nih.gov/clinvar/) - _relationships among human variations and clinical phenotypes;_
+* [x] [**COSMIC Cancer gene census**](http://cancer.sanger.ac.uk/census/) - _about 500 genes for which mutations have been causally implicated in cancer;_
+* [x] [**HGMD**](http://www.hgmd.cf.ac.uk/ac/index.php) - _the Human Gene Mutation Database; gene lesions responsible for human inherited disease._
 
-* [x] [**OMIM**](http://www.omim.org/) - _associated variant has Mendelian diseases_
-* [x] [**ClinVar**](http://www.ncbi.nlm.nih.gov/clinvar/) - _relationships among human variations and clinical phenotypes_
-* [x] [**COSMIC Cancer gene census**](http://cancer.sanger.ac.uk/census/) - _about 500 genes for which mutations have been causally implicated in cancer_
-* [x] [**HGMD**](http://www.hgmd.cf.ac.uk/ac/index.php) - _The Human Gene Mutation Database, gene lesions responsible for human inherited disease_
 
 ###Regulation
+* [x] [**Encode**]() - _annotation of non-coding genom (including elements that act at the protein and RNA levels, and regulatory elements, ...)._
 
-* [x] [**Encode**]() - _Annotation of non-coding genom (including elements that act at the protein and RNA levels, and regulatory elements, ...)_
 
 ###Conservation
+* [x] [**PhyloP**](https://genome.ucsc.edu/cgi-bin/hgTables?hgsid=506321175_h1JbHXxGYrLbdVyTCqBUNBk7diW8&clade=vertebrate&org=Zebrafish&db=danRer7&hgta_group=allTables&hgta_track=danRer7&hgta_table=phyloP8way&hgta_regionType=range&position=chr13%3A20187470-20192898&hgta_outputType=wigData&hgta_outFileName=) - _conservation score derived from Multiz alignment of 8 vertebrate species;_
+* [x] [**PhastCons**](http://genome.ucsc.edu/goldenPath/help/phastCons.html) - _gives a score, the more an area is preserved in the species, the higher the score is._
 
-* [ ] PhyloP
-* [ ] PhastCons 
 
 ###Prediction
-
-* [ ] dbNSFP
+* [x] [**dbNSFP**](https://sites.google.com/site/jpopgen/dbNSFP) - _variants database that compiles for each variant several informations (prediction score, conservation score, ...)._
 
