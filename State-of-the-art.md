@@ -6,8 +6,7 @@ Annotation tools
 Below, as a resume of this state of the art, the list of all good ideas found by testing others tools, and also the list of all wrong thinks, and how we could avoid/fix it in regovar.
 
 
-Pros
---
+###Pros
 * Open Source license and free to use;
 * Interactivity (Regovar shall be strong enougth to return result quickly);
 * Saving intermediate results while doing an analyse;
@@ -18,8 +17,7 @@ Pros
 * Bed regions filter
 * Server side computing (speed up analyses and save space for users)
 
-Cons
---
+###Cons
 <ul>
 <li>No friendly user interface<br/>
 <i>Regovar shall propose a modern and ergonomic HMI;</i></li>
@@ -35,8 +33,7 @@ Cons
 </ul>
 
 
-Summary of tested softwares
---
+###Summary of tested softwares
 * [x] [~~Alamut visual~~](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_visual) (license fee)
 * [x] [**Alamut Batch**](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_batch) (license fee)
 * [ ] [Annovar](https://github.com/REGOVAR/REGOVAR/wiki/soft_annovar)
@@ -89,34 +86,34 @@ Prediction tools
 * [ ] Vest3Score
 
 
-
+***
 
 Databases
 ===
 
 ###Genes
-
-* [x] [RefGen](http://ucscbrowser.genap.ca/cgi-bin/hgTables?hgsid=7474_TguneC5qhYKxDwJ1WJ3XiiTSRbCd&hgta_doSchemaDb=hg19&hgta_doSchemaTable=refGene) - list of know transcriptions
-* [ ] Gencode
+* [x] [RefGen](http://ucscbrowser.genap.ca/cgi-bin/hgTables?hgsid=7474_TguneC5qhYKxDwJ1WJ3XiiTSRbCd&hgta_doSchemaDb=hg19&hgta_doSchemaTable=refGene) - _list of know transcriptions_
+* [ ] [Gencode](http://www.gencodegenes.org/about.html)
 * [ ] UCSC Gene 
 
 ###Variation 
-* [ ] 1000 Genomes
-* [ ] dbSNP 
+* [x] [**1000 Genomes**](http://www.1000genomes.org/data) - _2500 genoms (vcf files)_
+* [x] [**dbNSFP**](https://sites.google.com/site/jpopgen/dbNSFP) - _variants database that compiles for each variant several informations (prediction score, conservation score, ...)_
+* [x] [**dbSNP**](http://www.ncbi.nlm.nih.gov/SNP/index.html) - _SNP variants database_
 * [ ] DGV 
-* [ ] ExAC
+* [x] [**ExAC**](http://exac.broadinstitute.org/about) - _variants databases aggregation with additional information like population frequencies_
 * [ ] EVS
 
 ###Phenotype & literature
 
-* [ ] OMIM
-* [ ] ClinVar
-* [ ] Cancer gene census
-* [ ] HGMD
+* [x] [**OMIM**](http://www.omim.org/) - _associated variant has Mendelian diseases_
+* [x] [**ClinVar**](http://www.ncbi.nlm.nih.gov/clinvar/) - _relationships among human variations and clinical phenotypes_
+* [x] [**COSMIC Cancer gene census**](http://cancer.sanger.ac.uk/census/) - _about 500 genes for which mutations have been causally implicated in cancer_
+* [x] [**HGMD**](http://www.hgmd.cf.ac.uk/ac/index.php) - _The Human Gene Mutation Database, gene lesions responsible for human inherited disease_
 
 ###Regulation
 
-* [ ] Encode 
+* [x] [**Encode**]() - _Annotation of non-coding genom (including elements that act at the protein and RNA levels, and regulatory elements, ...)_
 
 ###Conservation
 
