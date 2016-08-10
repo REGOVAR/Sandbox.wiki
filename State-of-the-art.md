@@ -92,9 +92,9 @@ Databases
 ===
 
 ###Genes
-* [x] [RefGen](http://ucscbrowser.genap.ca/cgi-bin/hgTables?hgsid=7474_TguneC5qhYKxDwJ1WJ3XiiTSRbCd&hgta_doSchemaDb=hg19&hgta_doSchemaTable=refGene) - _list of know transcriptions;_
-* [x] [Gencode](http://www.gencodegenes.org/about.html) - _sub-project of the ENCODE; enhanced human genom database, including protein-coding loci with alternatively splices variants, non-coding loci and pseudogenes;_
-* [ ] [**UCSC Gene**](https://genome.ucsc.edu/cgi-bin/hgTables) - _online browser which allow to find description and download severeal of the best known databases._
+* [x] [**RefGen**](http://ucscbrowser.genap.ca/cgi-bin/hgTables?hgsid=7474_TguneC5qhYKxDwJ1WJ3XiiTSRbCd&hgta_doSchemaDb=hg19&hgta_doSchemaTable=refGene) - _list of know transcriptions;_
+* [x] [**Gencode**](http://www.gencodegenes.org/about.html) - _sub-project of the ENCODE; enhanced human genom database, including protein-coding loci with alternatively splices variants, non-coding loci and pseudogenes;_
+* [x] [**UCSC Gene**](https://genome.ucsc.edu/cgi-bin/hgTables) - _online browser which allow to find description and download severeal of the best known databases._
 
 ###Variation 
 * [x] [**1000 Genomes**](http://www.1000genomes.org/data) - _2500 genoms (vcf files);_
