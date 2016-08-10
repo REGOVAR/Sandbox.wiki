@@ -25,4 +25,4 @@ _BAPT (Bioinformatics Pipeline Analysis Toolkit) aims to standardize analyzes (p
 
 Screenshots
 ===
-![](http://consortium-normand.baclesse.fr/images/0/00/Diagram_CDC.png)
+![](https://raw.githubusercontent.com/REGOVAR/REGOVAR/master/docs/state%20of%20the%20art/tools%20snapshots/bapt-pipe.png)
