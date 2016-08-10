@@ -34,31 +34,31 @@ Below, as a resume of this state of the art, the list of all good ideas found by
 
 
 ###Summary of tested softwares
-* [x] [~~Alamut visual~~](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_visual) (license fee)
-* [x] [**Alamut Batch**](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_batch) (license fee)
+* [x] [~~Alamut visual~~](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_visual) - _license fee, native GUI;_
+* [x] [**Alamut Batch**](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_batch) - _license fee, cmd line tool;_
 * [ ] [Annovar](https://github.com/REGOVAR/REGOVAR/wiki/soft_annovar)
-* [ ] [BAPT](https://github.com/REGOVAR/REGOVAR/wiki/soft_BAPT) (free)
-* [ ] [DNAstar](https://github.com/REGOVAR/REGOVAR/wiki/soft_dnastar) (trial, license fee)
+* [x] [BAPT](https://github.com/REGOVAR/REGOVAR/wiki/soft_BAPT) - _free, cmd line tool_
+* [ ] [DNAstar](https://github.com/REGOVAR/REGOVAR/wiki/soft_dnastar) - _license fee, native GUI;_
 * [ ] ERIS
 * [ ] EVA (old version free, web)
-* [ ] [**ExAM**] (http://sourceforge.net/projects/exam-exome-analysis-and-mining/) (free)
-* [x] [**Exomiser**](https://github.com/REGOVAR/REGOVAR/wiki/soft_exomiser)
+* [ ] [ExAM] (http://sourceforge.net/projects/exam-exome-analysis-and-mining/) - _free;_
+* [x] [**Exomiser**](https://github.com/REGOVAR/REGOVAR/wiki/soft_exomiser) - _free, cmd line, online tool demo ;_
 * [ ] Galaxy (libre, web)
 * [ ] Gemini (libre, console)
-* [x] [**Gene.iobio**](https://github.com/REGOVAR/REGOVAR/wiki/soft_geneiobio)
+* [x] [**Gene.iobio**](https://github.com/REGOVAR/REGOVAR/wiki/soft_geneiobio) - _free, online GUI, online API;_
 * [ ] GenoDiag (payant), test gratuit dispo (mail 02/2016)
-* [ ] [**Genouest**](http://www.genouest.org/) - [git](https://github.com/genouest) (libre)
+* [ ] [**Genouest**](http://www.genouest.org/) - [git](https://github.com/genouest) (free)
 * [ ] KNIME (libre)
-* [ ] Nextgene
+* [ ] Nextgene - sacha essaye de le faire fonctionner :)
 * [ ] Polyweb
 * [ ] Taverne (libre)
 * [ ] UCSC genome browser (libre, web)
-* [x] [**VarAFT**](https://github.com/REGOVAR/REGOVAR/wiki/soft_varaft) (free)
-* [ ] [VaRank](http://www.lbgi.fr/VaRank/) (free, mail 12/2015)
+* [x] [**VarAFT**](https://github.com/REGOVAR/REGOVAR/wiki/soft_varaft) - _free, native GUI;_
+* [x] [VaRank](https://github.com/REGOVAR/REGOVAR/wiki/soft_varank) - _free, cmd line tool;_
 * [ ] Variant Analysis
-* [x] [**VariantTools**](https://github.com/REGOVAR/REGOVAR/wiki/soft_vtools)
+* [x] [**VariantTools**](https://github.com/REGOVAR/REGOVAR/wiki/soft_vtools) - _free, cmd line tool;_
 * [ ] VarSeq (mail Sacha 22/07/2016)
-* [x] [**wAnnovar**] (https://github.com/REGOVAR/REGOVAR/wiki/soft_wannovar)
+* [x] [**wAnnovar**] (https://github.com/REGOVAR/REGOVAR/wiki/soft_wannovar) - _free, online tool;_
 
 
 
