@@ -69,22 +69,35 @@ Softwares
 
 Prediction
 --
-* [ ] CADD
-* [ ] FATHMM
-* [ ] GERP
-* [ ] Human Splicing Finder
-* [ ] LRScore
-* [ ] LRT
-* [ ] Mutation Taster
-* [ ] MutationAssessor
-* [ ] PhastCons
-* [ ] PhyloP
-* [ ] Polyphen2 (HDIV HVAR)
-* [ ] RadialSVM
-* [ ] SIFT
-* [ ] SiPhy
-* [ ] UMD Predictor
-* [ ] Vest3Score
+
+<table>
+<tr><th>Name</th><th>Description</th><tr>
+<tr><td>CADD</td><td>
+<ul><li></li></ul></td></tr>
+<tr><td valign="top">FATHMM</td><td><ul><li></li></ul></td></tr>
+<tr><td valign="top">GERP</td><td><ul><li></li></ul></td></tr>
+<tr><td valign="top">Human Splicing Finder</td><td><ul><li></li></ul></td></tr>
+<tr><td valign="top">LRScore</td><td><ul><li></li></ul></td></tr>
+<tr><td valign="top">LRT</td><td><ul><li></li></ul></td></tr>
+<tr><td valign="top">Mutation Taster</td><td><ul><li></li></ul></td></tr>
+<tr><td valign="top">MutationAssessor</td><td><ul><li></li></ul></td></tr>
+<tr><td valign="top">PhastCons</td><td><ul><li></li></ul></td></tr>
+<tr><td valign="top">PhyloP</td><td><ul><li></li></ul></td></tr>
+<tr><td valign="top">Polyphen2 (HDIV HVAR)</td><td><ul><li></li></ul></td></tr>
+<tr><td valign="top">RadialSVM</td><td><ul><li></li></ul></td></tr>
+
+<tr><td valign="top"><b><a href="http://sift.jcvi.org/">SIFT</a></b></td><td><ul>
+   <li>Prediction via databases</li>
+   <li>Coding genom</li>
+   <li>Based on the degree of conservation of amino acid</li>
+</ul></td></tr>
+<tr><td valign="top">SiPhy</td><td><ul><li></li></ul></td></tr>
+<tr><td valign="top">UMD Predictor</td><td><ul><li></li></ul></td></tr>
+<tr><td valign="top">Vest3Score</td><td><ul><li></li></ul></td></tr>
+</table>
+
+
+
 
 Databases
 --
