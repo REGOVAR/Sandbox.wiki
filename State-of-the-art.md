@@ -87,8 +87,8 @@ Prediction
 <tr><td valign="top">RadialSVM</td><td><ul><li></li></ul></td></tr>
 
 <tr><td valign="top"><b><a href="http://sift.jcvi.org/">SIFT</a></b></td><td><ul>
-   <li>Prediction via databases</li>
-   <li>Coding genom</li>
+   <li>Databases</li>
+   <li>Work only for coding genom</li>
    <li>Based on the degree of conservation of amino acid</li>
 </ul></td></tr>
 <tr><td valign="top">SiPhy</td><td><ul><li></li></ul></td></tr>
