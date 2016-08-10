@@ -1,7 +1,7 @@
 Here is a state of the art of genetic data analysis. In the context of Regovar project, we will focus mainly on variant analysis, prediction tools and on databases available.
 Once this state of the art done, we will decide which features and data that will be managed by Regovar.
 
-Resume
+Annotation tools
 ===
 Below, as a resume of this state of the art, the list of all good ideas found by testing others tools, and also the list of all wrong thinks, and how we could avoid/fix it in regovar.
 
@@ -34,11 +34,8 @@ Cons
 <i>Regovar heavy client shall be available on the 3 mains OS : Linux, Windows and Mac.</i></li>
 </ul>
 
-***
 
-Summary of tested tools
-===
-Softwares
+Summary of tested softwares
 --
 * [x] [~~Alamut visual~~](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_visual) (license fee)
 * [x] [**Alamut Batch**](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_batch) (license fee)
@@ -67,63 +64,39 @@ Softwares
 * [x] [**wAnnovar**] (https://github.com/REGOVAR/REGOVAR/wiki/soft_wannovar)
 
 
-Prediction
---
 
+***
 
-<table>
-<tr><th>Name</th><th>Description</th><tr>
-<tr><td>CADD</td><td>
-<ul><li></li></ul></td></tr>
-<tr><td valign="top"><b><a href="http://ibis.tau.ac.il/ssat/SpliceSiteFrame.htm>SSAT</a></b></td><td><ul>
-   <li>Algorithm (Shapiro and Senapathy)</li>
-   <li>Splicing site prediction</li>
-   <li>Primate and Rodents</li>
-   <li>Online tool</li>
-   <li>INPUT : FASTA</li>
-</ul></td></tr>
+Prediction tools
+===
 
-<tr><td valign="top"><b><a href="http://fathmm.biocompute.org.uk/">FATHMM</a></b></td><td><ul>
-   <li>Functional Analysis through Hidden Markov Models</li>
-   <li>Predicting the functional consequences of non-synonymous single nucleotide variants (nsSNVs), and non-coding variants</li>
-   <li>HMM trained on the <a href="http://www.hgmd.cf.ac.uk/ac/index.php">HGMD</a> database</li>
-   <li>Free and open source, possibility to download and trained with our datasets</li>
-</ul></td></tr>
-
-<tr><td valign="top"><b><a href="http://mendel.stanford.edu/SidowLab/downloads/gerp/">GERP</a></b></td><td><ul>
-   <li></li>
-</ul></td></tr>
-
-<tr><td valign="top"><b><a href="http://www.umd.be/HSF3/">Human Splicing Finder</a></b></td><td><ul>
-   <li></li>
-</ul></td></tr>
-<tr><td valign="top">LRScore</td><td><ul><li></li></ul></td></tr>
-<tr><td valign="top">LRT</td><td><ul><li></li></ul></td></tr>
-<tr><td valign="top">Mutation Taster</td><td><ul><li></li></ul></td></tr>
-<tr><td valign="top">MutationAssessor</td><td><ul><li></li></ul></td></tr>
-<tr><td valign="top">PhastCons</td><td><ul><li></li></ul></td></tr>
-<tr><td valign="top">PhyloP</td><td><ul><li></li></ul></td></tr>
-<tr><td valign="top">Polyphen2 (HDIV HVAR)</td><td><ul><li></li></ul></td></tr>
-<tr><td valign="top">RadialSVM</td><td><ul><li></li></ul></td></tr>
-
-<tr><td valign="top"><b><a href="http://sift.jcvi.org/">SIFT</a></b></td><td><ul>
-   <li>Databases</li>
-   <li>Work only for coding genom</li>
-   <li>Based on the degree of conservation of amino acid</li>
-</ul></td></tr>
-<tr><td valign="top">SiPhy</td><td><ul><li></li></ul></td></tr>
-<tr><td valign="top">UMD Predictor</td><td><ul><li></li></ul></td></tr>
-<tr><td valign="top">Vest3Score</td><td><ul><li></li></ul></td></tr>
-</table>
+* [ ] CADD
+* [x] [**SSAT**](http://ibis.tau.ac.il/ssat/SpliceSiteFrame.htm) - Online tool to predict splicing sites (Shapiro and Senapathy Algorithm)
+* [x] [**FATHMM**](http://fathmm.biocompute.org.uk/) - Predicting the functional consequences of non-synonymous single nucleotide variants (nsSNVs), and non-coding variants. HMM trained on the [HGMD]. Free and open source, possibility to download and trained with our datasets(http://www.hgmd.cf.ac.uk/ac/index.php) database;
+* [ ] [**GERP**](http://mendel.stanford.edu/SidowLab/downloads/gerp/)
+* [ ] [**Human Splicing Finder**](http://www.umd.be/HSF3/)
+* [ ] LRScore
+* [ ] LRT
+* [ ] Mutation Taster
+* [ ] MutationAssessor
+* [ ] PhastCons
+* [ ] PhyloP<
+* [ ] Polyphen2 (HDIV HVAR)
+* [ ] RadialSVM
+* [x] [**SIFT**](http://sift.jcvi.org/) - Only for coding genom, prediction based on the degree of conservation of amino acid
+* [ ] SiPhy
+* [ ] UMD Predictor
+* [ ] Vest3Score
 
 
 
 
 Databases
---
+===
+
 ###Genes
 
-* [ ] RefGene 
+* [x] [RefGen](http://ucscbrowser.genap.ca/cgi-bin/hgTables?hgsid=7474_TguneC5qhYKxDwJ1WJ3XiiTSRbCd&hgta_doSchemaDb=hg19&hgta_doSchemaTable=refGene) - list of know transcriptions
 * [ ] Gencode
 * [ ] UCSC Gene 
 
@@ -154,50 +127,3 @@ Databases
 
 * [ ] dbNSFP
 
-
-
-
-_Variants
-* [ ] ?? Base de donnée cumulant les grandes cohortes d'exomes
-
-
-* [ ] CG46
-
-
-
-_Variants_
-* [ ] ?? Base de donnée cumulant les grandes cohortes d'exomes
-* [ ] 1000 Genomes
-* [ ] Cancer gene census
-* [ ] CG46
-* [ ] ClinVar
-* [ ] Cosmic
-* [ ] dbNSFP
-* [ ] dbSNP
-* [ ] Decipher et DDD
-* [ ] EVS
-* [ ] ExAC
-* [ ] gEAR [ext link] (http://gear.igs.umaryland.edu)
-* [ ] Geno2MP [ext link] (http://geno2mp.gs.washington.edu/Geno2MP/#/)
-* [ ] GoNL
-* [ ] GWAS
-* [ ] HRC
-* [ ] Kaviar
-* [ ] MakeMatcher
-* [ ] Matchmaker Exchange
-* [ ] MyGene2
-* [ ] NCI60
-* [ ] Occular Tissue DB [ext link] (https://genome.uiowa.edu/otdb/)
-* [ ] Phenome Central
-* [ ] SHIELD [ext link] (https://shield.hms.harvard.edu/)
-* [ ] Sisu [ext link] (http://www.sisuproject.fi)
-
-_Misc_
-* [ ] ENCODE
-* [ ] HPO
-* [ ] HGMD
-* [ ] OMIM
-* [ ] RefGene
-  - **Resume :** list of know transcriptions
-  - [Schema description](http://ucscbrowser.genap.ca/cgi-bin/hgTables?hgsid=7474_TguneC5qhYKxDwJ1WJ3XiiTSRbCd&hgta_doSchemaDb=hg19&hgta_doSchemaTable=refGene)
-  - [SQL schema](http://hgdownload.cse.ucsc.edu/goldenpath/hg19/database/refGene.sql), [data (txt.gz)](http://hgdownload.cse.ucsc.edu/goldenpath/hg19/database/refGene.txt.gz)
