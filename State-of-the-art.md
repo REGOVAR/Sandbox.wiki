@@ -68,8 +68,8 @@ Prediction tools
 ===
 
 * [ ] CADD
-* [x] [**SSAT**](http://ibis.tau.ac.il/ssat/SpliceSiteFrame.htm) - Online tool to predict splicing sites (Shapiro and Senapathy Algorithm)
-* [x] [**FATHMM**](http://fathmm.biocompute.org.uk/) - Predicting the functional consequences of non-synonymous single nucleotide variants (nsSNVs), and non-coding variants. HMM trained on the [HGMD](http://www.hgmd.cf.ac.uk/ac/index.php). Free and open source, possibility to download and trained with our datasets database;
+* [x] [**SSAT**](http://ibis.tau.ac.il/ssat/SpliceSiteFrame.htm) - _online tool to predict splicing sites (Shapiro and Senapathy Algorithm);_
+* [x] [**FATHMM**](http://fathmm.biocompute.org.uk/) - _predicting the functional consequences of non-synonymous single nucleotide variants (nsSNVs), and non-coding variants. HMM trained on the [HGMD](http://www.hgmd.cf.ac.uk/ac/index.php). Free and open source, possibility to download and trained with our datasets database;_
 * [ ] [**GERP**](http://mendel.stanford.edu/SidowLab/downloads/gerp/)
 * [ ] [**Human Splicing Finder**](http://www.umd.be/HSF3/)
 * [ ] LRScore
@@ -77,10 +77,10 @@ Prediction tools
 * [ ] Mutation Taster
 * [ ] MutationAssessor
 * [ ] PhastCons
-* [ ] PhyloP<
-* [ ] Polyphen2 (HDIV HVAR)
+* [ ] PhyloP
+* [x] [**Polyphen2** (HDIV HVAR)](http://genetics.bwh.harvard.edu/pph2/) - _predicts possible impact of an amino acid substitution on the structure and function of a human protein using straightforward physical and comparative considerations;_
 * [ ] RadialSVM
-* [x] [**SIFT**](http://sift.jcvi.org/) - Only for coding genom, prediction based on the degree of conservation of amino acid
+* [x] [**SIFT**](http://sift.jcvi.org/) - _only for coding genom, prediction based on the degree of conservation of amino acid;_
 * [ ] SiPhy
 * [ ] UMD Predictor
 * [ ] Vest3Score
