@@ -78,11 +78,11 @@ Prediction tools
 * [x] [**PhastCons**](http://genome.ucsc.edu/goldenPath/help/phastCons.html) - _gives a score, the more an area is preserved in the species, the higher the score is;_
 * [x] [**PhyloP**](https://genome.ucsc.edu/cgi-bin/hgTables?hgsid=506321175_h1JbHXxGYrLbdVyTCqBUNBk7diW8&clade=vertebrate&org=Zebrafish&db=danRer7&hgta_group=allTables&hgta_track=danRer7&hgta_table=phyloP8way&hgta_regionType=range&position=chr13%3A20187470-20192898&hgta_outputType=wigData&hgta_outFileName=) - _conservation score derived from Multiz alignment of 8 vertebrate species._
 * [x] [**Polyphen2** (HDIV HVAR)](http://genetics.bwh.harvard.edu/pph2/) - _predicts possible impact of an amino acid substitution on the structure and function of a human protein using straightforward physical and comparative considerations;_
-* [ ] RadialSVM
+* [x] ~~RadialSVM~~ - _algo type like HMM_
 * [x] [**SIFT**](http://sift.jcvi.org/) - _only for coding genom, prediction based on the degree of conservation of amino acid;_
-* [ ] SiPhy
-* [ ] UMD Predictor
-* [ ] Vest3Score
+* [ ] [**SiPhy**](http://portals.broadinstitute.org/genome_bio/siphy/) - _free tool that 
+* [x] [UMD Predictor](http://umd-predictor.eu/) - _identify potential pathogenic variations, by analyzing localization within the protein, conservation, biochemical properties of the mutant and wild-type residues, and the potential impact of the variation on mRNA_
+* [x] ~~Vest3Score~~ - _404_
 
 
 ***
