@@ -30,3 +30,4 @@ _Command-line tool, annotating and ranking SNVs and indels; annotates genetic va
 
 Screenshots
 ===
+![](https://raw.githubusercontent.com/REGOVAR/REGOVAR/master/docs/state%20of%20the%20art/tools%20snapshots/varank_workflow.png)
