@@ -97,16 +97,16 @@ Databases
 
 ###Variation 
 * [x] [**1000 Genomes**](http://www.1000genomes.org/data) - _2500 genoms (vcf files);_
+* [x] [**ClinVar**](http://www.ncbi.nlm.nih.gov/clinvar/) - _relationships among human variations and clinical phenotypes;_
 * [x] [**dbSNP**](http://www.ncbi.nlm.nih.gov/SNP/index.html) - _SNP variants database;_
 * [x] [**DGV**](http://dgv.tcag.ca/dgv/app/home) - _curated catalogue of human genomic structural variation;_ 
 * [x] [**EVS**](http://evs.gs.washington.edu/EVS/) - _Exome Variant Server; genes mutatation contributing to heart, lung and blood disorders;_
 * [x] [**ExAC**](http://exac.broadinstitute.org/about) - _variants databases aggregation with additional information like population frequencies._
+* [x] [**HGMD**](http://www.hgmd.cf.ac.uk/ac/index.php) - _the Human Gene Mutation Database; gene lesions responsible for human inherited disease;_
 
 
 ###Phenotype & literature
-* [x] [**ClinVar**](http://www.ncbi.nlm.nih.gov/clinvar/) - _relationships among human variations and clinical phenotypes;_
 * [x] [**COSMIC Cancer gene census**](http://cancer.sanger.ac.uk/census/) - _about 500 genes for which mutations have been causally implicated in cancer;_
-* [x] [**HGMD**](http://www.hgmd.cf.ac.uk/ac/index.php) - _the Human Gene Mutation Database; gene lesions responsible for human inherited disease;_
 * [x] [**OMIM**](http://www.omim.org/) - _associated variant has Mendelian diseases._
 
 
