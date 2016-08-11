@@ -111,7 +111,7 @@ Databases
 
 
 ###Regulation
-* [x] [**Encode**]() - _annotation of non-coding genom (including elements that act at the protein and RNA levels, and regulatory elements, ...)._
+* [x] [**Encode**](https://genome.ucsc.edu/ENCODE/) - _annotation of non-coding genom (including elements that act at the protein and RNA levels, and regulatory elements, ...)._
 
 
 ###Prediction
