@@ -66,7 +66,6 @@ Below, as a resume of this state of the art, the list of all good ideas found by
 
 Prediction tools
 ===
-
 * [ ] CADD
 * [x] [**SSAT**](http://ibis.tau.ac.il/ssat/SpliceSiteFrame.htm) - _online tool to predict splicing sites (Shapiro and Senapathy Algorithm);_
 * [x] [**FATHMM**](http://fathmm.biocompute.org.uk/) - _predicting the functional consequences of non-synonymous single nucleotide variants (nsSNVs), and non-coding variants. HMM trained on the [HGMD](http://www.hgmd.cf.ac.uk/ac/index.php). Free and open source, possibility to download and trained with our datasets database;_
@@ -76,8 +75,8 @@ Prediction tools
 * [ ] LRT
 * [ ] Mutation Taster
 * [ ] MutationAssessor
-* [ ] PhastCons
-* [ ] PhyloP
+* [x] [**PhastCons**](http://genome.ucsc.edu/goldenPath/help/phastCons.html) - _gives a score, the more an area is preserved in the species, the higher the score is;_
+* [x] [**PhyloP**](https://genome.ucsc.edu/cgi-bin/hgTables?hgsid=506321175_h1JbHXxGYrLbdVyTCqBUNBk7diW8&clade=vertebrate&org=Zebrafish&db=danRer7&hgta_group=allTables&hgta_track=danRer7&hgta_table=phyloP8way&hgta_regionType=range&position=chr13%3A20187470-20192898&hgta_outputType=wigData&hgta_outFileName=) - _conservation score derived from Multiz alignment of 8 vertebrate species._
 * [x] [**Polyphen2** (HDIV HVAR)](http://genetics.bwh.harvard.edu/pph2/) - _predicts possible impact of an amino acid substitution on the structure and function of a human protein using straightforward physical and comparative considerations;_
 * [ ] RadialSVM
 * [x] [**SIFT**](http://sift.jcvi.org/) - _only for coding genom, prediction based on the degree of conservation of amino acid;_
@@ -113,11 +112,6 @@ Databases
 
 ###Regulation
 * [x] [**Encode**]() - _annotation of non-coding genom (including elements that act at the protein and RNA levels, and regulatory elements, ...)._
-
-
-###Conservation
-* [x] [**PhastCons**](http://genome.ucsc.edu/goldenPath/help/phastCons.html) - _gives a score, the more an area is preserved in the species, the higher the score is;_
-* [x] [**PhyloP**](https://genome.ucsc.edu/cgi-bin/hgTables?hgsid=506321175_h1JbHXxGYrLbdVyTCqBUNBk7diW8&clade=vertebrate&org=Zebrafish&db=danRer7&hgta_group=allTables&hgta_track=danRer7&hgta_table=phyloP8way&hgta_regionType=range&position=chr13%3A20187470-20192898&hgta_outputType=wigData&hgta_outFileName=) - _conservation score derived from Multiz alignment of 8 vertebrate species._
 
 
 ###Prediction
