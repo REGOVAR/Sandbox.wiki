@@ -39,7 +39,7 @@ Below, as a resume of this state of the art, the list of all good ideas found by
 * [ ] [Annovar](https://github.com/REGOVAR/REGOVAR/wiki/soft_annovar)
 * [x] [BAPT](https://github.com/REGOVAR/REGOVAR/wiki/soft_BAPT) - _free, cmd line tool_
 * [ ] [DNAstar](https://github.com/REGOVAR/REGOVAR/wiki/soft_dnastar) - _license fee, native GUI;_
-* [ ] ERIS
+* [x] [**ERIS**](https://github.com/REGOVAR/REGOVAR/wiki/soft_eris) - _free, online GUI;_
 * [ ] EVA (old version free, web)
 * [ ] [ExAM] (http://sourceforge.net/projects/exam-exome-analysis-and-mining/) - _free;_
 * [x] [**Exomiser**](https://github.com/REGOVAR/REGOVAR/wiki/soft_exomiser) - _free, cmd line, online tool demo ;_
