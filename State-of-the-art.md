@@ -54,7 +54,7 @@ Below, as a resume of this state of the art, the list of all good ideas found by
 * [ ] Taverne (libre)
 * [ ] UCSC genome browser (libre, web)
 * [x] [**VarAFT**](https://github.com/REGOVAR/REGOVAR/wiki/soft_varaft) - _free, native GUI;_
-* [x] [VaRank](https://github.com/REGOVAR/REGOVAR/wiki/soft_varank) - _free, cmd line tool;_
+* [x] [**VaRank**](https://github.com/REGOVAR/REGOVAR/wiki/soft_varank) - _free, cmd line tool;_
 * [ ] Variant Analysis
 * [x] [**VariantTools**](https://github.com/REGOVAR/REGOVAR/wiki/soft_vtools) - _free, cmd line tool;_
 * [ ] VarSeq (mail Sacha 22/07/2016)
