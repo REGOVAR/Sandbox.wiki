@@ -34,7 +34,7 @@ Below, as a resume of this state of the art, the list of all good ideas found by
 
 
 ###Summary of tested softwares
-* [x] [~~Alamut visual~~](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_visual) - _license fee, native GUI;_
+* [x] [Alamut visual](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_visual) - _license fee, native GUI;_
 * [x] [**Alamut Batch**](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_batch) - _license fee, cmd line tool;_
 * [ ] [Annovar](https://github.com/REGOVAR/REGOVAR/wiki/soft_annovar)
 * [x] [BAPT](https://github.com/REGOVAR/REGOVAR/wiki/soft_BAPT) - _free, cmd line tool_
@@ -73,6 +73,7 @@ Prediction tools
 * [ ] [**Human Splicing Finder**](http://www.umd.be/HSF3/)
 * [ ] LRScore
 * [ ] LRT
+* [ ] [**MutaScript**](http://www.assises-genetique.org/upload/flash1.pdf) - page 5
 * [ ] Mutation Taster
 * [ ] MutationAssessor
 * [x] [**PhastCons**](http://genome.ucsc.edu/goldenPath/help/phastCons.html) - _gives a score, the more an area is preserved in the species, the higher the score is;_
@@ -100,15 +101,18 @@ Databases
 ###Variation 
 * [x] [**1000 Genomes**](http://www.1000genomes.org/data) - _2500 genoms (vcf files);_
 * [x] [**ClinVar**](http://www.ncbi.nlm.nih.gov/clinvar/) - _relationships among human variations and clinical phenotypes;_
+* [x] [**COSMIC Cancer gene census**](http://cancer.sanger.ac.uk/census/) - _about 500 genes for which mutations have been causally implicated in cancer;_
 * [x] [**dbSNP**](http://www.ncbi.nlm.nih.gov/SNP/index.html) - _SNP variants database;_
 * [x] [**DGV**](http://dgv.tcag.ca/dgv/app/home) - _curated catalogue of human genomic structural variation;_ 
 * [x] [**EVS**](http://evs.gs.washington.edu/EVS/) - _Exome Variant Server; genes mutatation contributing to heart, lung and blood disorders;_
 * [x] [**ExAC**](http://exac.broadinstitute.org/about) - _variants databases aggregation with additional information like population frequencies._
+* [ ] [**GoNL**](http://www.nlgenome.nl/) - _769 genomes;_
 * [x] [**HGMD**](http://www.hgmd.cf.ac.uk/ac/index.php) - _the Human Gene Mutation Database; gene lesions responsible for human inherited disease;_
 
 
+
 ###Phenotype & literature
-* [x] [**COSMIC Cancer gene census**](http://cancer.sanger.ac.uk/census/) - _about 500 genes for which mutations have been causally implicated in cancer;_
+
 * [x] [**OMIM**](http://www.omim.org/) - _associated variant has Mendelian diseases._
 
 
