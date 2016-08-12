@@ -1,5 +1,9 @@
 ![Regovar datamodel](https://raw.githubusercontent.com/REGOVAR/REGOVAR/master/docs/diagrams/db_schema.png)
 
+***
+
+* Download [create_all sql](https://github.com/REGOVAR/REGOVAR/blob/master/sandbox/create_all.sql)
+* Download [drop_all sql](https://github.com/REGOVAR/REGOVAR/blob/master/sandbox/drop_all.sql)
 
 ***
 
