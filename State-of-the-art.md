@@ -103,6 +103,7 @@ Databases
 * [x] [**ClinVar**](http://www.ncbi.nlm.nih.gov/clinvar/) - _relationships among human variations and clinical phenotypes;_
 * [x] [**COSMIC Cancer gene census**](http://cancer.sanger.ac.uk/census/) - _about 500 genes for which mutations have been causally implicated in cancer;_
 * [x] [**dbSNP**](http://www.ncbi.nlm.nih.gov/SNP/index.html) - _SNP variants database;_
+* [x] [**Decipher**](https://decipher.sanger.ac.uk/) - _contains data from 21510 patients who have given consent for broad data-sharing. Used to share and compare phenotypic and genotypic data_
 * [x] [**DGV**](http://dgv.tcag.ca/dgv/app/home) - _curated catalogue of human genomic structural variation;_ 
 * [x] [**EVS**](http://evs.gs.washington.edu/EVS/) - _Exome Variant Server; genes mutatation contributing to heart, lung and blood disorders;_
 * [x] [**ExAC**](http://exac.broadinstitute.org/about) - _variants databases aggregation with additional information like population frequencies._
