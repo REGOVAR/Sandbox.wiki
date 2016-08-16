@@ -16,6 +16,8 @@ Below, as a resume of this state of the art, the list of all good ideas found by
 * Quick diagnostic's features (predifined set of genes and filters/annotation)
 * Bed regions filter
 * Server side computing (speed up analyses and save space for users)
+* User friendly (users without programming experience can easily use tools and workflows)
+
 
 ###Cons
 <ul>
@@ -47,7 +49,7 @@ Below, as a resume of this state of the art, the list of all good ideas found by
 * [ ] EVA (old version free, web)
 * [ ] [ExAM] (http://sourceforge.net/projects/exam-exome-analysis-and-mining/) - _free;_
 * [x] [**Exomiser**](https://github.com/REGOVAR/REGOVAR/wiki/soft_exomiser) - _free, cmd line, online tool demo ;_
-* [ ] Galaxy (libre, web)
+* [x] [**Galaxy**](https://github.com/REGOVAR/REGOVAR/wiki/soft_galaxy) - _free, online GUI_
 * [ ] Gemini (libre, console)
 * [x] [**Gene.iobio**](https://github.com/REGOVAR/REGOVAR/wiki/soft_geneiobio) - _free, online GUI, online API;_
 * [ ] GenoDiag (payant), test gratuit dispo (mail 02/2016)
