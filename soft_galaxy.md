@@ -30,6 +30,6 @@ _Open, web-based platform for accessible, reproducible, and transparent computat
 
 Screenshots
 ===
-![](https://raw.githubusercontent.com/REGOVAR/REGOVAR/master/docs/state%20of%20the%20art/tools%20snapshots/galaxy-import.jpg)
+![](https://raw.githubusercontent.com/REGOVAR/REGOVAR/5e980629e70723884f58c86bb61e5a9503a96f02/docs/state%20of%20the%20art/tools%20snapshots/galaxy-import.jpg)
 
-![](https://raw.githubusercontent.com/REGOVAR/REGOVAR/master/docs/state%20of%20the%20art/tools%20snapshots/galaxy-workflow.jpg)
+![](https://raw.githubusercontent.com/REGOVAR/REGOVAR/5e980629e70723884f58c86bb61e5a9503a96f02/docs/state%20of%20the%20art/tools%20snapshots/galaxy-workflow.jpg)
