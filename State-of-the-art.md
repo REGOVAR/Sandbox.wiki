@@ -36,8 +36,8 @@ Below, as a resume of this state of the art, the list of all good ideas found by
 ###Summary of tested softwares
 * [x] [Alamut visual](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_visual) - _license fee, native GUI;_
 * [x] [**Alamut Batch**](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_batch) - _license fee, cmd line tool;_
-* [ ] [Annovar](https://github.com/REGOVAR/REGOVAR/wiki/soft_annovar)
-* [x] [BAPT](https://github.com/REGOVAR/REGOVAR/wiki/soft_BAPT) - _free, cmd line tool_
+* [x] [**Annovar**](https://github.com/REGOVAR/REGOVAR/wiki/soft_annovar)
+* [x] [**BAPT**](https://github.com/REGOVAR/REGOVAR/wiki/soft_BAPT) - _free, cmd line tool_
 * [ ] [DNAstar](https://github.com/REGOVAR/REGOVAR/wiki/soft_dnastar) - _license fee, native GUI;_
 * [ ] [ERIS](https://github.com/REGOVAR/REGOVAR/wiki/soft_eris) - _no license fee but not free, online GUI;_
 * [ ] EVA (old version free, web)
