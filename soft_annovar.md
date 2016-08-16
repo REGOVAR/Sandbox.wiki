@@ -4,16 +4,16 @@ _Command-line tool, supports SNPs, INDELs, CNVs and block substitutions, provide
 
 
 * [Website](http://annovar.openbioinformatics.org/en/latest/)
-* INPUTS : 
-* OUTPUTS : 
-* OS : 
-* Techno : 
+* INPUTS : VCF, GFF, SOAP, CASAVA, ... (conversion tool provided)
+* OUTPUTS : VCF, CSV
+* OS : Linux, Windows, MacOS
+* Techno : perl
 
 <table><tr><td valign="top">
 <b>Pros:</b>
 <ul>
-  <li>used by lot of people<i></i></li>
-  <li>meta tools<i></i></li>
+  <li>widely used by the community<i></i></li>
+  <li>good meta tools for annotation<i></i></li>
   <li> - <i></i></li>
 </ul>
 </td><td valign="top">
@@ -21,7 +21,7 @@ _Command-line tool, supports SNPs, INDELs, CNVs and block substitutions, provide
 <ul>
   <li>not user friendly - <i>command line</i></li>
   <li>borring setting up - <i>need to download lot of database to be able to annotate</i></li>
-  <li> - <i></i></li></i></li>
+  <li>selects automatic (and only) varying the most deleterious</li>
 </ul>
 </td></tr></table>
 
@@ -29,3 +29,4 @@ _Command-line tool, supports SNPs, INDELs, CNVs and block substitutions, provide
 
 Screenshots
 ===
+![](https://raw.githubusercontent.com/REGOVAR/REGOVAR/master/docs/state%20of%20the%20art/tools%20snapshots/annovar.png)
