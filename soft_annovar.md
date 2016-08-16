@@ -12,16 +12,15 @@ _Command-line tool, supports SNPs, INDELs, CNVs and block substitutions, provide
 <table><tr><td valign="top">
 <b>Pros:</b>
 <ul>
-  <li> - <i></i></li>
-  <li> - <i></i></li>
-  <li> - <i></i></li>
+  <li>used by lot of people<i></i></li>
+  <li>meta tools<i></i></li>
   <li> - <i></i></li>
 </ul>
 </td><td valign="top">
 <b>Cons :</b>
 <ul>
-  <li> - <i></i></li>
-  <li> - <i></i></li>
+  <li>not user friendly - <i>command line</i></li>
+  <li>borring setting up - <i>need to download lot of database to be able to annotate</i></li>
   <li> - <i></i></li></i></li>
 </ul>
 </td></tr></table>
