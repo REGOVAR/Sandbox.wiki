@@ -105,7 +105,7 @@ Databases
 ===
 
 ###Genes
-* [ ] [Ensembl]()
+* [x] [**Ensembl**](http://www.ensembl.org/info/genome/index.html) - _stores areas of the genome that differ between individual genomes ("variants") and, where available, associated disease and phenotype information_
 * [x] [**Gencode**](http://www.gencodegenes.org/about.html) - _sub-project of the ENCODE; enhanced human genom database, including protein-coding loci with alternatively splices variants, non-coding loci and pseudogenes;_
 * [x] [**RefGen**](http://ucscbrowser.genap.ca/cgi-bin/hgTables?hgsid=7474_TguneC5qhYKxDwJ1WJ3XiiTSRbCd&hgta_doSchemaDb=hg19&hgta_doSchemaTable=refGene) - _list of know transcriptions;_
 * [x] [**UCSC Gene**](https://genome.ucsc.edu/cgi-bin/hgTables) - _online browser which allow to find description and download severeal of the best known databases._
