@@ -78,22 +78,20 @@ Below, as a resume of this state of the art, the list of all good ideas found by
 
 Prediction tools
 ===
-* [x] [**CADD**](http://cadd.gs.washington.edu/) - _quantitatively prioritize functional, deleterious, and disease causal variants across a wide range of functional categories, effect sizes and genetic architectures_
-* [x] [**dbNSFP**](https://sites.google.com/site/jpopgen/dbNSFP) - _variants database that compiles for each variant several informations (prediction score, conservation score, ...)._
+* [x] [**CADD**](http://cadd.gs.washington.edu/) - _Combined Annotation Dependent Depletion; quantitatively prioritize functional, deleterious, and disease causal variants across a wide range of functional categories, effect sizes and genetic architectures;_
+* [x] [**dbNSFP**](https://sites.google.com/site/jpopgen/dbNSFP) - _variants database that compiles for each variant several informations (prediction score, conservation score, ...);_
 * [x] [**FATHMM**](http://fathmm.biocompute.org.uk/) - _predicting the functional consequences of non-synonymous single nucleotide variants (nsSNVs), and non-coding variants. HMM trained on the [HGMD](http://www.hgmd.cf.ac.uk/ac/index.php). Free and open source, possibility to download and trained with our datasets database;_
-* [ ] [**GERP**](http://mendel.stanford.edu/SidowLab/downloads/gerp/)
-* [ ] [**Human Splicing Finder**](http://www.umd.be/HSF3/)
-* [ ] LRScore
-* [ ] LRT
-* [ ] [**MutaScript**](http://www.assises-genetique.org/upload/flash1.pdf) - page 5
-* [ ] Mutation Taster
-* [ ] MutationAssessor
+* [x] [**GERP**](http://mendel.stanford.edu/SidowLab/downloads/gerp/) - _Genomic Evolutionary Rate Profiling; gives a score, the more an area is preserved in the species, the higher the score is;_
+* [x] [**Human Splicing Finder**](http://www.umd.be/HSF3/) - _aimed to help studying the pre-mRNA splicing; integrated all available matrices to identify exonic and intronic motifs, as well as new matrices to identify hnRNP A1, Tra2-β and 9G8;_
+* [x] [**MutaScript**](http://www.assises-genetique.org/upload/flash1.pdf) (page 5) - _give a mutational score to transcript;_
+* [x] [**Mutation Taster**](http://www.mutationtaster.org/) - _online tool to predict the impact of a variant in coding or non coding sequence (based on Ensembl);_
+* [x] [**MutationAssessor**](http://mutationassessor.org/r3/) - _predicts the functional impact of amino-acid substitutions in proteins, such as mutations discovered in cancer or missense polymorphisms. The functional impact is assessed based on evolutionary conservation of the affected amino acid in protein homologs. The method has been validated on a large set (60k) of disease associated (OMIM) and polymorphic variants;_
 * [x] [**PhastCons**](http://genome.ucsc.edu/goldenPath/help/phastCons.html) - _gives a score, the more an area is preserved in the species, the higher the score is;_
 * [x] [**PhyloP**](https://genome.ucsc.edu/cgi-bin/hgTables?hgsid=506321175_h1JbHXxGYrLbdVyTCqBUNBk7diW8&clade=vertebrate&org=Zebrafish&db=danRer7&hgta_group=allTables&hgta_track=danRer7&hgta_table=phyloP8way&hgta_regionType=range&position=chr13%3A20187470-20192898&hgta_outputType=wigData&hgta_outFileName=) - _conservation score derived from Multiz alignment of 8 vertebrate species._
 * [x] [**Polyphen2** (HDIV HVAR)](http://genetics.bwh.harvard.edu/pph2/) - _predicts possible impact of an amino acid substitution on the structure and function of a human protein using straightforward physical and comparative considerations;_
 * [x] ~~RadialSVM~~ - _algo type like HMM_
 * [x] [**SIFT**](http://sift.jcvi.org/) - _only for coding genom, prediction based on the degree of conservation of amino acid;_
-* [ ] [**SiPhy**](http://portals.broadinstitute.org/genome_bio/siphy/) - _free tool that 
+* [x] [**SiPhy**](http://portals.broadinstitute.org/genome_bio/siphy/) - _help o detect bases under specises conservation. It takes full advantage of deeply sequenced **phylogenies** to estimate both unlikely substitution patterns as well as slowdowns or accelerations in mutation rates;_
 * [x] [**SSAT**](http://ibis.tau.ac.il/ssat/SpliceSiteFrame.htm) - _online tool to predict splicing sites (Shapiro and Senapathy Algorithm);_
 * [x] [UMD Predictor](http://umd-predictor.eu/) - _identify potential pathogenic variations, by analyzing localization within the protein, conservation, biochemical properties of the mutant and wild-type residues, and the potential impact of the variation on mRNA_
 * [x] ~~Vest3Score~~ - _404_
