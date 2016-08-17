@@ -83,6 +83,7 @@ Prediction tools
 * [x] [**FATHMM**](http://fathmm.biocompute.org.uk/) - _predicting the functional consequences of non-synonymous single nucleotide variants (nsSNVs), and non-coding variants. HMM trained on the [HGMD](http://www.hgmd.cf.ac.uk/ac/index.php). Free and open source, possibility to download and trained with our datasets database;_
 * [x] [**GERP**](http://mendel.stanford.edu/SidowLab/downloads/gerp/) - _Genomic Evolutionary Rate Profiling; gives a score, the more an area is preserved in the species, the higher the score is;_
 * [x] [**Human Splicing Finder**](http://www.umd.be/HSF3/) - _aimed to help studying the pre-mRNA splicing; integrated all available matrices to identify exonic and intronic motifs, as well as new matrices to identify hnRNP A1, Tra2-β and 9G8;_
+* [x] ~~LR score / LRT~~ - _"common" statistical algorithm_
 * [x] [**MutaScript**](http://www.assises-genetique.org/upload/flash1.pdf) (page 5) - _give a mutational score to transcript;_
 * [x] [**Mutation Taster**](http://www.mutationtaster.org/) - _online tool to predict the impact of a variant in coding or non coding sequence (based on Ensembl);_
 * [x] [**MutationAssessor**](http://mutationassessor.org/r3/) - _predicts the functional impact of amino-acid substitutions in proteins, such as mutations discovered in cancer or missense polymorphisms. The functional impact is assessed based on evolutionary conservation of the affected amino acid in protein homologs. The method has been validated on a large set (60k) of disease associated (OMIM) and polymorphic variants;_
