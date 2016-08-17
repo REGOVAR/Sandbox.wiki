@@ -39,12 +39,18 @@ Below, as a resume of this state of the art, the list of all good ideas found by
 </ul>
 
 
+<li>boring setting befor stating<br/>
+<i>Regovar shall be easy to set up, and quickly ready to start</i></li>
+</ul>
+
+
+
 ###Summary of tested softwares
 * [x] [Alamut visual](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_visual) - _license fee, native GUI;_
 * [x] [**Alamut Batch**](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_batch) - _license fee, cmd line tool;_
 * [x] [**Annovar**](https://github.com/REGOVAR/REGOVAR/wiki/soft_annovar) - _free, cmd line_
 * [x] [**BAPT**](https://github.com/REGOVAR/REGOVAR/wiki/soft_BAPT) - _free, cmd line tool_
-* [ ] [DNAstar](https://github.com/REGOVAR/REGOVAR/wiki/soft_dnastar) - _license fee, native GUI;_
+* [ ] [**DNAstar**](https://github.com/REGOVAR/REGOVAR/wiki/soft_dnastar) - _license fee, native GUI;_
 * [ ] [ERIS](https://github.com/REGOVAR/REGOVAR/wiki/soft_eris) - _no license fee but not free, online GUI;_
 * [ ] EVA (old version free, web)
 * [ ] [ExAM] (http://sourceforge.net/projects/exam-exome-analysis-and-mining/) - _free;_
@@ -72,7 +78,7 @@ Below, as a resume of this state of the art, the list of all good ideas found by
 
 Prediction tools
 ===
-* [ ] CADD
+* [x] [**CADD**](http://cadd.gs.washington.edu/) - _quantitatively prioritize functional, deleterious, and disease causal variants across a wide range of functional categories, effect sizes and genetic architectures_
 * [x] [**dbNSFP**](https://sites.google.com/site/jpopgen/dbNSFP) - _variants database that compiles for each variant several informations (prediction score, conservation score, ...)._
 * [x] [**FATHMM**](http://fathmm.biocompute.org.uk/) - _predicting the functional consequences of non-synonymous single nucleotide variants (nsSNVs), and non-coding variants. HMM trained on the [HGMD](http://www.hgmd.cf.ac.uk/ac/index.php). Free and open source, possibility to download and trained with our datasets database;_
 * [ ] [**GERP**](http://mendel.stanford.edu/SidowLab/downloads/gerp/)
