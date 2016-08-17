@@ -12,7 +12,7 @@
 
 
 ### user
-_Store information related to Regovar's users_
+_Store information related to Regovar's users._
 
 | Field              | Type         | Description                                                      |
 | :----------------- | :----------- | :--------------------------------------------------------------- |
@@ -28,46 +28,54 @@ _Store information related to Regovar's users_
 
 
 ### project
-_describe a Regovar project_
+_A Regovar project; is like a folder on the OS. it's just here to organise and group analises and samples._
 
 | Field              | Type         | Description                                                      |
 | :----------------- | :----------- | :--------------------------------------------------------------- |
 | **id**             | serial       | [PK] unique id of the project                                    |
+| parent_id          | int          | [FK] can refer to another project id, the parent folder          |
 | name               | varchar(50)  | the name of the project; (owner_id, name) shall be unique        |
 | comments           | text         | some comments can be stored by project                           |
-| owner_id           | integer      | [FK] the id of the user who created this project                 |
-| creation_date      | datetime     | the date when the project have been created                      |
-| update_date        | datetime     | the last date when the project have been edited                  |
-| is_archived        | bool         | if the project is archived or not; see [archiving project]() feature |
+| data               | text         | JSON data that wrap several statistics/status about the content of this project |
+
+Data in data dictionary :
+* number of analyses
+* number of samples
+* space occupied in database / hard drive disk
+
 
 
 
 ### analysis
-_several differents analyses can be conducted on the same dataset of the project_
+_many differents analyses can be conducted on the dataset of the project_
 
 | Field              | Type         | Description                                                      |
 | :----------------- | :----------- | :--------------------------------------------------------------- |
 | **id**             | serial       | [PK] unique id of the analysis                                   |
 | name               | varchar(50)  | the name of the analysis                                         |
 | project_id         | int          | [FK] the id of the project that own te analysis                  |
+| owner_id           | integer      | [FK] the id of the user who created this project                 |
 | comments           | text         | some comments can be stored about the analysis                   |
 | template_id        | int          | the id of the template (pipe) on which this analysis is based    |
 | template_settings  | text         | some custom parameters can be set for the analysis               |
+| creation_date      | datetime     | the date when the analysis have been created                     |
+| update_date        | datetime     | the last date when the analysis have been edited                 |
+| is_archived        | bool         | if the analysis is archived or not; see [archiving analysis]() feature |
+| status             | enum         | current status of the analysis : init, in progress, done         |
 
 
 
 ### selection
-__
+_A selection is a subset of variant obtained by applying filters_
 
 | Field              | Type         | Description                                                      |
 | :----------------- | :----------- | :--------------------------------------------------------------- |
 | **id**             | serial       | [PK] unique id of the user                                       |
-| name               | varchar(50)  | the name of the analyse                                          |
-| project_id         | int          | [FK] the id of the project that own te analyse                   |
-| comments           | text         | some comments can be stored about the analyse                    |
-| template_id        | int          | the id of the template (pipe) on which this analyse is based     |
-| template_settings  | text         | some custom parameters can be set the analyse                    |
-
+| analysis_id        | int          | [FK] the id of the analysis                                      |
+| name               | varchar(50)  | the displayed name of the selection                              |
+| comments           | text         | some comments can be stored about the selection                  |
+| order              | int          | selection are displayed in an ordered list that the user can arrange as he want|
+| query              | text         | the JSON description of the query use to retrieve data of this selection|
 
 
 
@@ -84,4 +92,18 @@ __
 
 ### sample_variant
 
-### 
+### parameter
+_Store common config / parameters_
+
+| Field              | Type         | Description                                                      |
+| :----------------- | :----------- | :--------------------------------------------------------------- |
+| **key**            | varchar(50)  | [PK] unique key that identify the parameter                      |
+| value              | varchar(255) | the stored value of the parameter                                |
+| description        | varchar(255) | the description of the parameter                                 |
+
+Parameter :
+* **DatabaseVersion** : the current version of the database;
+* **HeavyClientLastVersion** : the version available (and complient with this version of the database) for the last Regovar heavy client;
+* **HeavyClient** : JSON dictionary with all information usefull for the Regovar Launcher to be able to download/update the heavy clients;
+* **LastBackupDate** : the date of the last database dump;
+* **RegovarDatabaseUUID* : UUID of the Regovar database; will be used for during export/import or synchronization with other databases in order to be able to know from where are comming new data imported into the database
