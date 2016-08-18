@@ -1,4 +1,4 @@
-[![Regovar datamodel](https://raw.githubusercontent.com/REGOVAR/REGOVAR/b5784a0807405e0e81abb01fa23f97eb96ac9fd0/docs/diagrams/db_schema.png)](https://raw.githubusercontent.com/REGOVAR/REGOVAR/b5784a0807405e0e81abb01fa23f97eb96ac9fd0/docs/diagrams/db_schema.png)
+[![Regovar datamodel](https://raw.githubusercontent.com/REGOVAR/REGOVAR/master/docs/diagrams/db_schema.png)](https://raw.githubusercontent.com/REGOVAR/REGOVAR/master/docs/diagrams/db_schema.png)
 
 ***
 
