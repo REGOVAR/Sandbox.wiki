@@ -46,18 +46,18 @@ Below, as a resume of this state of the art, the list of all good ideas found by
 
 
 ###Summary of tested softwares
-* [x] [Alamut visual](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_visual) - _license fee, native GUI;_
-* [x] [**Alamut Batch**](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_batch) - _license fee, cmd line tool;_
+* [x] [Alamut visual](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_visual) - _license fee, native GUI_
+* [x] [**Alamut Batch**](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_batch) - _license fee, cmd line tool_
 * [x] [**Annovar**](https://github.com/REGOVAR/REGOVAR/wiki/soft_annovar) - _free, cmd line_
 * [x] [**BAPT**](https://github.com/REGOVAR/REGOVAR/wiki/soft_BAPT) - _free, cmd line tool_
-* [ ] [**DNAstar**](https://github.com/REGOVAR/REGOVAR/wiki/soft_dnastar) - _license fee, native GUI;_
-* [ ] [ERIS](https://github.com/REGOVAR/REGOVAR/wiki/soft_eris) - _no license fee but not free, online GUI;_
+* [ ] [**DNAstar**](https://github.com/REGOVAR/REGOVAR/wiki/soft_dnastar) - _license fee, native GUI_
+* [ ] [ERIS](https://github.com/REGOVAR/REGOVAR/wiki/soft_eris) - _no license fee but not free, online GUI_
 * [ ] EVA (old version free, web)
-* [ ] [ExAM] (http://sourceforge.net/projects/exam-exome-analysis-and-mining/) - _free;_
-* [x] [**Exomiser**](https://github.com/REGOVAR/REGOVAR/wiki/soft_exomiser) - _free, cmd line, online tool demo ;_
+* [ ] [ExAM] (http://sourceforge.net/projects/exam-exome-analysis-and-mining/) - _free_
+* [x] [**Exomiser**](https://github.com/REGOVAR/REGOVAR/wiki/soft_exomiser) - _free, cmd line, online tool demo_
 * [x] [**Galaxy**](https://github.com/REGOVAR/REGOVAR/wiki/soft_galaxy) - _free, online GUI_
-* [ ] Gemini (libre, console)
-* [x] [**Gene.iobio**](https://github.com/REGOVAR/REGOVAR/wiki/soft_geneiobio) - _free, online GUI, online API;_
+* [x] [**Gemini**](https://github.com/REGOVAR/REGOVAR/wiki/soft_gemini) - _free, cmd line_
+* [x] [**Gene.iobio**](https://github.com/REGOVAR/REGOVAR/wiki/soft_geneiobio) - _free, online GUI, online API_
 * [ ] GenoDiag (payant), test gratuit dispo (mail 02/2016)
 * [ ] [**Genouest**](http://www.genouest.org/) - [git](https://github.com/genouest) (free)
 * [ ] KNIME (libre)
@@ -65,12 +65,12 @@ Below, as a resume of this state of the art, the list of all good ideas found by
 * [ ] Polyweb
 * [ ] Taverne (libre)
 * [ ] UCSC genome browser (libre, web)
-* [x] [**VarAFT**](https://github.com/REGOVAR/REGOVAR/wiki/soft_varaft) - _free, native GUI;_
-* [x] [**VaRank**](https://github.com/REGOVAR/REGOVAR/wiki/soft_varank) - _free, cmd line tool;_
+* [x] [**VarAFT**](https://github.com/REGOVAR/REGOVAR/wiki/soft_varaft) - _free, native GUI_
+* [x] [**VaRank**](https://github.com/REGOVAR/REGOVAR/wiki/soft_varank) - _free, cmd line tool_
 * [ ] Variant Analysis
-* [x] [**VariantTools**](https://github.com/REGOVAR/REGOVAR/wiki/soft_vtools) - _free, cmd line tool;_
+* [x] [**VariantTools**](https://github.com/REGOVAR/REGOVAR/wiki/soft_vtools) - _free, cmd line tool_
 * [ ] VarSeq (mail Sacha 22/07/2016)
-* [x] [**wAnnovar**] (https://github.com/REGOVAR/REGOVAR/wiki/soft_wannovar) - _free, online tool;_
+* [x] [**wAnnovar**] (https://github.com/REGOVAR/REGOVAR/wiki/soft_wannovar) - _free, online tool_
 
 
 
@@ -78,24 +78,24 @@ Below, as a resume of this state of the art, the list of all good ideas found by
 
 Prediction tools
 ===
-* [x] [**CADD**](http://cadd.gs.washington.edu/) - _Combined Annotation Dependent Depletion; quantitatively prioritize functional, deleterious, and disease causal variants across a wide range of functional categories, effect sizes and genetic architectures;_
-* [x] [**dbNSFP**](https://sites.google.com/site/jpopgen/dbNSFP) - _variants database that compiles for each variant several informations (prediction score, conservation score, ...);_
-* [x] [**FATHMM**](http://fathmm.biocompute.org.uk/) - _predicting the functional consequences of non-synonymous single nucleotide variants (nsSNVs), and non-coding variants. HMM trained on the [HGMD](http://www.hgmd.cf.ac.uk/ac/index.php). Free and open source, possibility to download and trained with our datasets database;_
-* [x] [**GERP**](http://mendel.stanford.edu/SidowLab/downloads/gerp/) - _Genomic Evolutionary Rate Profiling; gives a score, the more an area is preserved in the species, the higher the score is;_
-* [x] [**Human Splicing Finder**](http://www.umd.be/HSF3/) - _aimed to help studying the pre-mRNA splicing; integrated all available matrices to identify exonic and intronic motifs, as well as new matrices to identify hnRNP A1, Tra2-β and 9G8;_
+* [x] [**CADD**](http://cadd.gs.washington.edu/) - _Combined Annotation Dependent Depletion; quantitatively prioritize functional, deleterious, and disease causal variants across a wide range of functional categories, effect sizes and genetic architectures_
+* [x] [**dbNSFP**](https://sites.google.com/site/jpopgen/dbNSFP) - _variants database that compiles for each variant several informations (prediction score, conservation score, ...)_
+* [x] [**FATHMM**](http://fathmm.biocompute.org.uk/) - _predicting the functional consequences of non-synonymous single nucleotide variants (nsSNVs), and non-coding variants. HMM trained on the [HGMD](http://www.hgmd.cf.ac.uk/ac/index.php). Free and open source, possibility to download and trained with our datasets database_
+* [x] [**GERP**](http://mendel.stanford.edu/SidowLab/downloads/gerp/) - _Genomic Evolutionary Rate Profiling; gives a score, the more an area is preserved in the species, the higher the score is_
+* [x] [**Human Splicing Finder**](http://www.umd.be/HSF3/) - _aimed to help studying the pre-mRNA splicing; integrated all available matrices to identify exonic and intronic motifs, as well as new matrices to identify hnRNP A1, Tra2-β and 9G8_
 * [x] ~~LR score / LRT~~ - _"common" statistical algorithm_
-* [x] [**MutaScript**](http://www.assises-genetique.org/upload/flash1.pdf) (page 5) - _give a mutational score to transcript;_
-* [x] [**Mutation Taster**](http://www.mutationtaster.org/) - _online tool to predict the impact of a variant in coding or non coding sequence (based on Ensembl);_
-* [x] [**MutationAssessor**](http://mutationassessor.org/r3/) - _predicts the functional impact of amino-acid substitutions in proteins, such as mutations discovered in cancer or missense polymorphisms. The functional impact is assessed based on evolutionary conservation of the affected amino acid in protein homologs. The method has been validated on a large set (60k) of disease associated (OMIM) and polymorphic variants;_
-* [x] [**PhastCons**](http://genome.ucsc.edu/goldenPath/help/phastCons.html) - _gives a score, the more an area is preserved in the species, the higher the score is;_
-* [x] [**PhyloP**](https://genome.ucsc.edu/cgi-bin/hgTables?hgsid=506321175_h1JbHXxGYrLbdVyTCqBUNBk7diW8&clade=vertebrate&org=Zebrafish&db=danRer7&hgta_group=allTables&hgta_track=danRer7&hgta_table=phyloP8way&hgta_regionType=range&position=chr13%3A20187470-20192898&hgta_outputType=wigData&hgta_outFileName=) - _conservation score derived from Multiz alignment of 8 vertebrate species._
-* [x] [**Polyphen2** (HDIV HVAR)](http://genetics.bwh.harvard.edu/pph2/) - _predicts possible impact of an amino acid substitution on the structure and function of a human protein using straightforward physical and comparative considerations;_
+* [x] [**MutaScript**](http://www.assises-genetique.org/upload/flash1.pdf) (page 5) - _give a mutational score to transcript_
+* [x] [**Mutation Taster**](http://www.mutationtaster.org/) - _online tool to predict the impact of a variant in coding or non coding sequence (based on Ensembl)_
+* [x] [**MutationAssessor**](http://mutationassessor.org/r3/) - _predicts the functional impact of amino-acid substitutions in proteins, such as mutations discovered in cancer or missense polymorphisms. The functional impact is assessed based on evolutionary conservation of the affected amino acid in protein homologs. The method has been validated on a large set (60k) of disease associated (OMIM) and polymorphic variants_
+* [x] [**PhastCons**](http://genome.ucsc.edu/goldenPath/help/phastCons.html) - _gives a score, the more an area is preserved in the species, the higher the score is_
+* [x] [**PhyloP**](https://genome.ucsc.edu/cgi-bin/hgTables?hgsid=506321175_h1JbHXxGYrLbdVyTCqBUNBk7diW8&clade=vertebrate&org=Zebrafish&db=danRer7&hgta_group=allTables&hgta_track=danRer7&hgta_table=phyloP8way&hgta_regionType=range&position=chr13%3A20187470-20192898&hgta_outputType=wigData&hgta_outFileName=) - _conservation score derived from Multiz alignment of 8 vertebrate species_
+* [x] [**Polyphen2** (HDIV HVAR)](http://genetics.bwh.harvard.edu/pph2/) - _predicts possible impact of an amino acid substitution on the structure and function of a human protein using straightforward physical and comparative considerations_
 * [x] ~~RadialSVM~~ - _algo type like HMM_
-* [x] [**SIFT**](http://sift.jcvi.org/) - _only for coding genom, prediction based on the degree of conservation of amino acid;_
-* [x] [**SiPhy**](http://portals.broadinstitute.org/genome_bio/siphy/) - _help o detect bases under specises conservation. It takes full advantage of deeply sequenced **phylogenies** to estimate both unlikely substitution patterns as well as slowdowns or accelerations in mutation rates;_
-* [x] [**SSAT**](http://ibis.tau.ac.il/ssat/SpliceSiteFrame.htm) - _online tool to predict splicing sites (Shapiro and Senapathy Algorithm);_
+* [x] [**SIFT**](http://sift.jcvi.org/) - _only for coding genom, prediction based on the degree of conservation of amino acid_
+* [x] [**SiPhy**](http://portals.broadinstitute.org/genome_bio/siphy/) - _help o detect bases under specises conservation. It takes full advantage of deeply sequenced **phylogenies** to estimate both unlikely substitution patterns as well as slowdowns or accelerations in mutation rates_
+* [x] [**SSAT**](http://ibis.tau.ac.il/ssat/SpliceSiteFrame.htm) - _online tool to predict splicing sites (Shapiro and Senapathy Algorithm)_
 * [x] [UMD Predictor](http://umd-predictor.eu/) - _identify potential pathogenic variations, by analyzing localization within the protein, conservation, biochemical properties of the mutant and wild-type residues, and the potential impact of the variation on mRNA_
-* [x] ~~Vest3Score~~ - _404_
+
 
 
 ***
@@ -105,31 +105,31 @@ Databases
 
 ###Genes
 * [x] [**Ensembl**](http://www.ensembl.org/info/genome/index.html) - _stores areas of the genome that differ between individual genomes ("variants") and, where available, associated disease and phenotype information_
-* [x] [**Gencode**](http://www.gencodegenes.org/about.html) - _sub-project of the ENCODE; enhanced human genom database, including protein-coding loci with alternatively splices variants, non-coding loci and pseudogenes;_
-* [x] [**RefGen**](http://ucscbrowser.genap.ca/cgi-bin/hgTables?hgsid=7474_TguneC5qhYKxDwJ1WJ3XiiTSRbCd&hgta_doSchemaDb=hg19&hgta_doSchemaTable=refGene) - _list of know transcriptions;_
-* [x] [**UCSC Gene**](https://genome.ucsc.edu/cgi-bin/hgTables) - _online browser which allow to find description and download severeal of the best known databases._
+* [x] [**Gencode**](http://www.gencodegenes.org/about.html) - _sub-project of the ENCODE; enhanced human genom database, including protein-coding loci with alternatively splices variants, non-coding loci and pseudogenes_
+* [x] [**RefGen**](http://ucscbrowser.genap.ca/cgi-bin/hgTables?hgsid=7474_TguneC5qhYKxDwJ1WJ3XiiTSRbCd&hgta_doSchemaDb=hg19&hgta_doSchemaTable=refGene) - _list of know transcriptions_
+* [x] [**UCSC Gene**](https://genome.ucsc.edu/cgi-bin/hgTables) - _online browser which allow to find description and download severeal of the best known databases_
 
 ###Variation 
-* [x] [**1000 Genomes**](http://www.1000genomes.org/data) - _2500 genoms (vcf files);_
-* [x] [**ClinVar**](http://www.ncbi.nlm.nih.gov/clinvar/) - _relationships among human variations and clinical phenotypes;_
-* [x] [**COSMIC Cancer gene census**](http://cancer.sanger.ac.uk/census/) - _about 500 genes for which mutations have been causally implicated in cancer;_
-* [x] [**dbSNP**](http://www.ncbi.nlm.nih.gov/SNP/index.html) - _SNP variants database;_
+* [x] [**1000 Genomes**](http://www.1000genomes.org/data) - _2500 genoms (vcf files)_
+* [x] [**ClinVar**](http://www.ncbi.nlm.nih.gov/clinvar/) - _relationships among human variations and clinical phenotypes_
+* [x] [**COSMIC Cancer gene census**](http://cancer.sanger.ac.uk/census/) - _about 500 genes for which mutations have been causally implicated in cancer_
+* [x] [**dbSNP**](http://www.ncbi.nlm.nih.gov/SNP/index.html) - _SNP variants database_
 * [x] [**Decipher**](https://decipher.sanger.ac.uk/) - _contains data from 21510 patients who have given consent for broad data-sharing. Used to share and compare phenotypic and genotypic data_
-* [x] [**DGV**](http://dgv.tcag.ca/dgv/app/home) - _curated catalogue of human genomic structural variation;_ 
-* [x] [**EVS**](http://evs.gs.washington.edu/EVS/) - _Exome Variant Server; genes mutatation contributing to heart, lung and blood disorders;_
-* [x] [**ExAC**](http://exac.broadinstitute.org/about) - _variants databases aggregation with additional information like population frequencies._
-* [ ] [**GoNL**](http://www.nlgenome.nl/) - _769 genomes;_
-* [x] [**HGMD**](http://www.hgmd.cf.ac.uk/ac/index.php) - _the Human Gene Mutation Database; gene lesions responsible for human inherited disease;_
+* [x] [**DGV**](http://dgv.tcag.ca/dgv/app/home) - _curated catalogue of human genomic structural variation_ 
+* [x] [**EVS**](http://evs.gs.washington.edu/EVS/) - _Exome Variant Server; genes mutatation contributing to heart, lung and blood disorders_
+* [x] [**ExAC**](http://exac.broadinstitute.org/about) - _variants databases aggregation with additional information like population frequencies_
+* [x] [**GoNL**](http://www.nlgenome.nl/) - _DNA of 750 Dutch people (trio)_
+* [x] [**HGMD**](http://www.hgmd.cf.ac.uk/ac/index.php) - _the Human Gene Mutation Database; gene lesions responsible for human inherited disease_
 
 
 
 ###Phenotype & literature
 
-* [x] [**OMIM**](http://www.omim.org/) - _associated variant has Mendelian diseases._
+* [x] [**OMIM**](http://www.omim.org/) - _associated variant has Mendelian diseases_
 
 
 ###Regulation
-* [x] [**Encode**](https://genome.ucsc.edu/ENCODE/) - _annotation of non-coding genom (including elements that act at the protein and RNA levels, and regulatory elements, ...)._
+* [x] [**Encode**](https://genome.ucsc.edu/ENCODE/) - _annotation of non-coding genom (including elements that act at the protein and RNA levels, and regulatory elements, ...)_
 
 
 
