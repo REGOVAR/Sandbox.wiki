@@ -19,6 +19,7 @@ _Framework for human genome annotations. Variants are automatically annotated by
 <b>Cons :</b>
 <ul>
   <li>not user friendly - <i>cmd line and need competences with SQL database (at least), and python</i></li>
+  <li>precalculated annotation - <i>not possible to add custom annotation</i></li>
 </ul>
 </td></tr></table>
 
