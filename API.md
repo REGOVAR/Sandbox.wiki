@@ -36,7 +36,6 @@
 		"template_settings" : 	""
 		"creation_date" : 		"2016-08-01"
 		"update_date" : 		"2016-08-17"
-		"is_archived" : 		False
 		"status" : 				"ready"
 	}
 
@@ -126,11 +125,7 @@
 		"end" :					""
 		"progress" :			50.26
 		"user" :				1234
-
-		core ?
-		priority ?
-		allocated ram ?
-
+		"priority" :			"hight" 	# enum : low, normal, hight
 	}
 
 	Log
@@ -166,27 +161,72 @@ _Here are the general principles followed by our API_
 	http://api.regovar.org/1/
 
 * **CRUD** :
+```
 	GET 	Read
 	POST	Create / execute action
 	UPDATE 	Update
-	DELETE	Delete or archive (some resources cannot be deleted for businesses raisons)
+	DELETE	Delete
+```
+
+
+
+
+* API Response, error handling and HTTP code :
+	- The only HTTP code returned by the API will be :
+		- 200 : server goes fine
+		- 404 : request not found
+		- 403 : authentication required
+		- 5XX : server error
+	- The API response is always a JSON object using utf8 encoding
+	- JSON response always have the same attributes :
+		- success : boolean that indicates if the request was successful
+		- result : the result of the request
+		- error_code : in case of request error, this error_code provides information about the error. The possible error_code values are documented for each API
+		- msg : in cas of error, provides an English error message relative to the error
+
+```
+	# Successful response example
+	HTTP code : 200
+	{
+		success: true,
+		result: 
+		{
+			logged_in: false,
+			challenge: "WpsbHdkBpRpHLMGQHZ1ri1uUqa4ce6Dw"
+		}
+	}
+	
+	# Error response example
+	HTTP code : 200
+	{
+		msg: "Invalid request",
+		success: false,
+		error_code: "invalid_request"
+	}
+```
 
 * **Pagination** : _Pagination is managed via the URL query-string._
 	- Only one parameter : "?range={first}-{end}" 
 	- Return result from {first} to {end} included (note that first element is 0)
-	- The HTTP return code of a paged query is 206 (Partial Content)
-	- The HTTP return code of a paged query is 200 (OK) only if the requested values cause the reassembled of all data collections
-	- Default pagination is set 
-	- The reply always provide the mandatory HTTP headers :
+	- Default pagination is set in the parameter table of the database : see range_default and range_max parameters
+	- The reply always add following attribute in the successful API response :
+		- range_offset : the index of the first item returned by the query
+		- range_limit : the index of the last item returned by the query
+		- range_count : the total number of element that contains the collection
+		- range_max : the maximum number that can be a query, all at once.
 ```
-		Content-Range	= {offset}–{limit}-{count}
-			{offset}	: the index of the first item returned by the query
-			{limit}		: the index of the last item returned by the query
-			{count}		: the total number of element that contains the collection
-
-		Accept-Range	= {max}
-			{max}		: the maximum number that can be a query, all at once.
-
+	HTTP code : 200
+	{
+		"success": true,
+		"result": 
+		{
+			// Result of the request
+		}
+		"range_offset" : 0,
+		"range_limit"  : 99,
+		"range_count"  : 12452,
+		"range_max"    : 1000,
+	}
 ```
 
 * **Filter** : _It's possible to quickly filter result via the URL query-string._
@@ -197,7 +237,7 @@ _Here are the general principles followed by our API_
 	- Complex filtering (other operator than equal, regexp, join, ...) shall use the query action. See below of this page the section about API Actions
 
 ```
-		# Return list of users with lastname is Dupont
+		# Return list of users with lastname is equal to "Dupont"
 		https://api.regovar.org/1/user?lasname=Dupont
 
 		# Return 100 first "deletion's" variants of the sample 4865 on the chromosom 1, 2 and X
@@ -220,15 +260,7 @@ _Here are the general principles followed by our API_
 		
 
 * Search :
-	- using Searchresult
-
-
-
-* Status code :
-
-
-
-* Error :
+	To be defined.
 
 
 
@@ -257,11 +289,79 @@ _Here are the general principles followed by our API_
 ```
 
 ### users
+```
+	GET 	/users				list of user (to use with filter and pagination attributes)
+	GET 	/users/{id}			the user with the provided {id}
+	GET		/users/me 			the connected user
+	POST	/users				create a new user
+	DELETE	/users/{id}			delete a user if possible (user shall not be linked to an analysis or a job)
+	PUT		/users/{id}			update an existing user
+```
 
 
-	GET 	/users/			
-	GET 	/users/			
-	POST	/users/
-	DELETE	/users/
-	PUT		/users/
+
+### projects
+```
+	GET 	/projects					list of projects
+	GET 	/projects/{id}				the project with the provided {id}
+	GET 	/projects/{id}/analyses		the analyses of the provided project
+	GET 	/projects/{id}/samples		the samples of the provided project
+	GET 	/projects/{id}/subjects		the subjects of the provided project
+	GET 	/projects/{id}/subjects		the subjects of the provided project
+	POST	/projects					create a new project
+	DELETE	/projects/{id}				delete a project if possible (shall be empty)
+	PUT		/projects/{id}				update an existing project
+```
+
+
+
+### analyses
+```
+	GET 	/analyses					list of analyses
+
+	GET 	/analyses/{id}				the analyse with the provided {id}
+	POST	/analyses					create a new analyse
+	DELETE	/analyses/{id}				delete a analyse if possible (shall have no jobs in progress, will delete associated file/sample)
+	PUT		/analyses/{id}				update an existing project
+```
+
+
+
+### templates
+
+
+
+### selections
+
+
+
+### subjects
+
+
+
+### samples
+
+
+
+### variants
+
+
+
+### jobs
+```
+	GET 	/jobs				list of jobs
+	GET 	/jobs/{id}			the analyse with the provided {id}
+	POST	/jobs				create a new analyse
+	DELETE	/jobs/{id}			delete a analyse if possible (shall have no jobs in progress, will delete associated file/sample)
+	PUT		/jobs/{id}			update an existing project
+```
+
+
+
+### logs
+
+
+
+### search
+
 
