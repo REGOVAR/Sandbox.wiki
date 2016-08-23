@@ -50,7 +50,7 @@ Below, as a resume of this state of the art, the list of all good ideas found by
 * [x] [**Alamut Batch**](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_batch) - _license fee, cmd line tool_
 * [x] [**Annovar**](https://github.com/REGOVAR/REGOVAR/wiki/soft_annovar) - _free, cmd line_
 * [x] [**BAPT**](https://github.com/REGOVAR/REGOVAR/wiki/soft_BAPT) - _free, cmd line tool_
-* [ ] [**DNAstar**](https://github.com/REGOVAR/REGOVAR/wiki/soft_dnastar) - _license fee, native GUI_
+* [x] [**DNAstar**](https://github.com/REGOVAR/REGOVAR/wiki/soft_dnastar) - _license fee, native GUI_
 * [ ] [ERIS](https://github.com/REGOVAR/REGOVAR/wiki/soft_eris) - _no license fee but not free, online GUI_
 * [ ] EVA (old version free, web)
 * [ ] [ExAM] (http://sourceforge.net/projects/exam-exome-analysis-and-mining/) - _free_
