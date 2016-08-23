@@ -27,4 +27,14 @@ _DNAStar provides a suite of tools to do as well as genomics transcriptomics or 
 
 Screenshots
 ===
+### SeqMan
 ![](https://raw.githubusercontent.com/REGOVAR/REGOVAR/master/docs/state%20of%20the%20art/tools%20snapshots/dnastar-seqman.png)
+
+### ArrayStar
+![](https://raw.githubusercontent.com/REGOVAR/REGOVAR/master/docs/state%20of%20the%20art/tools%20snapshots/dnastar-arrayStar-snptable.png)
+
+![](https://raw.githubusercontent.com/REGOVAR/REGOVAR/master/docs/state%20of%20the%20art/tools%20snapshots/dnastar-arrayStar-setlist.png)
+
+![](https://raw.githubusercontent.com/REGOVAR/REGOVAR/master/docs/state%20of%20the%20art/tools%20snapshots/dnastar-arrayStar-VennDiag.png)
+
+![](https://raw.githubusercontent.com/REGOVAR/REGOVAR/master/docs/state%20of%20the%20art/tools%20snapshots/dnastar-arrayStar-Filtering.png)
