@@ -46,7 +46,7 @@ Below, as a resume of this state of the art, the list of all good ideas found by
 
 
 ###Summary of tested softwares
-* [x] [Alamut visual](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_visual) - _license fee, native GUI_
+* [x] [**Alamut visual**](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_visual) - _license fee, native GUI_
 * [x] [**Alamut Batch**](https://github.com/REGOVAR/REGOVAR/wiki/soft_alamut_batch) - _license fee, cmd line tool_
 * [x] [**Annovar**](https://github.com/REGOVAR/REGOVAR/wiki/soft_annovar) - _free, cmd line_
 * [x] [**BAPT**](https://github.com/REGOVAR/REGOVAR/wiki/soft_BAPT) - _free, cmd line tool_
