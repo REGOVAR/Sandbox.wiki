@@ -28,6 +28,7 @@ _DNAStar provides a suite of tools to do as well as genomics transcriptomics or 
 <table><tr><td valign="top">
 <b>Pros:</b>
 <ul>
+  <li>allow to group sample when loading a vcf</li>
   <li>about 3-4 minutes to load a trio vcf with 60000 entries but then filtering is very quick
   <li>easy to use</li>
   <li>allow user to add custom annotation database</li>
