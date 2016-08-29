@@ -45,6 +45,10 @@ Below, as a resume of this state of the art, the list of all good ideas found by
 
 <li>Hard to install, lot of (and sometime old) dependencies<br/>
 <i>Regovar shall be easy to install for the enduser. package for Linux and Mac, setup exe for Windows. And shall require external dependencies that the user shall install himself</i></li>
+
+
+<li>Need to contact by email or phone the team to get a trial version of the tool<br>
+<i>Regovar shall be simple to test, without engaging the user (account creation, contact information, etc.)</i></li>
 </ul>
 
 
@@ -71,7 +75,7 @@ Below, as a resume of this state of the art, the list of all good ideas found by
 * [ ] [UCSC genome browser] (https://github.com/REGOVAR/REGOVAR/wiki/soft_ucscGenomeBrowser) - _free, online_
 * [x] [**VarAFT**](https://github.com/REGOVAR/REGOVAR/wiki/soft_varaft) - _free, native GUI_
 * [x] [**VaRank**](https://github.com/REGOVAR/REGOVAR/wiki/soft_varank) - _free, cmd line tool_
-* [ ] [**Variant Analysis**] (https://github.com/REGOVAR/REGOVAR/wiki/soft_variantAnalysis) - license fee, online_
+* [ ] [**Variant Analysis**] (https://github.com/REGOVAR/REGOVAR/wiki/soft_variantAnalysis) - _license fee, online_
 * [x] [**VariantTools**](https://github.com/REGOVAR/REGOVAR/wiki/soft_vtools) - _free, cmd line tool_
 * [x] [**VarSeq**] (https://github.com/REGOVAR/REGOVAR/wiki/soft_varseq) - _license fee, native GUI_
 * [x] [**wAnnovar**] (https://github.com/REGOVAR/REGOVAR/wiki/soft_wannovar) - _free, online tool_
