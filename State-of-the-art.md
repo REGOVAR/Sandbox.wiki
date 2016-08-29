@@ -56,7 +56,7 @@ Below, as a resume of this state of the art, the list of all good ideas found by
 * [x] [**BAPT**](https://github.com/REGOVAR/REGOVAR/wiki/soft_BAPT) - _free, cmd line tool_
 * [x] [**DNAstar**](https://github.com/REGOVAR/REGOVAR/wiki/soft_dnastar) - _license fee, native GUI_
 * [ ] [ERIS](https://github.com/REGOVAR/REGOVAR/wiki/soft_eris) - _no license fee but not free, online GUI_
-* [ ] [EVA] (https://github.com/REGOVAR/REGOVAR/wiki/soft_eva) - _old version free, web_
+* [ ] [EVA] (https://github.com/REGOVAR/REGOVAR/wiki/soft_eva) - _no more available ?_
 * [ ] [**ExAM**] (https://github.com/REGOVAR/REGOVAR/wiki/soft_exam) - _free_
 * [x] [**Exomiser**](https://github.com/REGOVAR/REGOVAR/wiki/soft_exomiser) - _free, cmd line, online tool demo_
 * [x] [**Galaxy**](https://github.com/REGOVAR/REGOVAR/wiki/soft_galaxy) - _free, online GUI_
