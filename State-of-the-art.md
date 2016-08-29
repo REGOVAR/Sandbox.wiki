@@ -68,7 +68,7 @@ Below, as a resume of this state of the art, the list of all good ideas found by
 * [x] [**Gene.iobio**](https://github.com/REGOVAR/REGOVAR/wiki/soft_geneiobio) - _free, online GUI, online API_
 * [ ] [GenoDiag] - _license fee_ , test gratuit dispo (mail 02/2016)
 * [ ] [Genouest](https://github.com/REGOVAR/REGOVAR/wiki/soft_genouest)
-* [ ] [KNIME] (https://github.com/REGOVAR/REGOVAR/wiki/soft_knime) - _free_
+* [ ] [Knime4Bio] (https://github.com/REGOVAR/REGOVAR/wiki/soft_knime) - _free_
 * [ ] [Nextgene] (https://github.com/REGOVAR/REGOVAR/wiki/soft_nextgene) - sacha essaye de le faire fonctionner :)
 * [ ] [Polyweb] (https://github.com/REGOVAR/REGOVAR/wiki/soft_polyweb)
 * [ ] [Taverne] (https://github.com/REGOVAR/REGOVAR/wiki/soft_taverne)
