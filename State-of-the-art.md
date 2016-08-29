@@ -41,6 +41,10 @@ Below, as a resume of this state of the art, the list of all good ideas found by
 
 <li>boring setting befor stating<br/>
 <i>Regovar shall be easy to set up, and quickly ready to start</i></li>
+
+
+<li>Hard to install, lot of (and sometime old) dependencies<br/>
+<i>Regovar shall be easy to install for the enduser. package for Linux and Mac, setup exe for Windows. And shall require external dependencies that the user shall install himself</i></li>
 </ul>
 
 
