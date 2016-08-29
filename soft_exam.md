@@ -19,7 +19,7 @@ with the chosen genetic disease model and frequency constraint (e.g. absence) in
 <b>Cons :</b>
 <ul>
   <li>Documentation hard to find, no website, ... just an python script alone in web</li>
-  <li>Hard to install - <i>lot of (and sometime old) dependencies, </li></li>
+  <li>Hard to install - <i>lot of (and sometime old) dependencies, compilation error, ...</li></li>
   <li>Expert tool - <i>lot of mandatory parameter</i></li>
   <li>All done client side - <i>lot of mandatory parameter</i></li>
 </ul>
