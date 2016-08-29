@@ -73,7 +73,7 @@ Below, as a resume of this state of the art, the list of all good ideas found by
 * [x] [**VaRank**](https://github.com/REGOVAR/REGOVAR/wiki/soft_varank) - _free, cmd line tool_
 * [ ] [Variant Analysis] (https://github.com/REGOVAR/REGOVAR/wiki/soft_variantAnalysis)
 * [x] [**VariantTools**](https://github.com/REGOVAR/REGOVAR/wiki/soft_vtools) - _free, cmd line tool_
-* [x] [**VarSeq**] (https://github.com/REGOVAR/REGOVAR/wiki/soft_varseq) - (mail Sacha 22/07/2016)
+* [x] [**VarSeq**] (https://github.com/REGOVAR/REGOVAR/wiki/soft_varseq) - _license fee, native GUI_
 * [x] [**wAnnovar**] (https://github.com/REGOVAR/REGOVAR/wiki/soft_wannovar) - _free, online tool_
 
 
