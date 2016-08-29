@@ -52,24 +52,24 @@ Below, as a resume of this state of the art, the list of all good ideas found by
 * [x] [**BAPT**](https://github.com/REGOVAR/REGOVAR/wiki/soft_BAPT) - _free, cmd line tool_
 * [x] [**DNAstar**](https://github.com/REGOVAR/REGOVAR/wiki/soft_dnastar) - _license fee, native GUI_
 * [ ] [ERIS](https://github.com/REGOVAR/REGOVAR/wiki/soft_eris) - _no license fee but not free, online GUI_
-* [ ] EVA (old version free, web)
-* [ ] [ExAM] (http://sourceforge.net/projects/exam-exome-analysis-and-mining/) - _free_
+* [ ] [EVA] (https://github.com/REGOVAR/REGOVAR/wiki/soft_eva) - _old version free, web_
+* [ ] [**ExAM**] (https://github.com/REGOVAR/REGOVAR/wiki/soft_exam) - _free_
 * [x] [**Exomiser**](https://github.com/REGOVAR/REGOVAR/wiki/soft_exomiser) - _free, cmd line, online tool demo_
 * [x] [**Galaxy**](https://github.com/REGOVAR/REGOVAR/wiki/soft_galaxy) - _free, online GUI_
 * [x] [**Gemini**](https://github.com/REGOVAR/REGOVAR/wiki/soft_gemini) - _free, cmd line_
 * [x] [**Gene.iobio**](https://github.com/REGOVAR/REGOVAR/wiki/soft_geneiobio) - _free, online GUI, online API_
-* [ ] GenoDiag (payant), test gratuit dispo (mail 02/2016)
-* [ ] [**Genouest**](http://www.genouest.org/) - [git](https://github.com/genouest) (free)
-* [ ] KNIME (libre)
-* [ ] Nextgene - sacha essaye de le faire fonctionner :)
-* [ ] Polyweb
-* [ ] Taverne (libre)
-* [ ] UCSC genome browser (libre, web)
+* [ ] [GenoDiag] - _license fee_ , test gratuit dispo (mail 02/2016)
+* [ ] [Genouest](https://github.com/REGOVAR/REGOVAR/wiki/soft_genouest)
+* [ ] [KNIME] (https://github.com/REGOVAR/REGOVAR/wiki/soft_knime) - _free_
+* [ ] [Nextgene] (https://github.com/REGOVAR/REGOVAR/wiki/soft_nextgene) - sacha essaye de le faire fonctionner :)
+* [ ] [Polyweb] (https://github.com/REGOVAR/REGOVAR/wiki/soft_polyweb)
+* [ ] [Taverne] (https://github.com/REGOVAR/REGOVAR/wiki/soft_taverne)
+* [ ] [UCSC genome browser] (https://github.com/REGOVAR/REGOVAR/wiki/soft_ucscGenomeBrowser) - _free, online_
 * [x] [**VarAFT**](https://github.com/REGOVAR/REGOVAR/wiki/soft_varaft) - _free, native GUI_
 * [x] [**VaRank**](https://github.com/REGOVAR/REGOVAR/wiki/soft_varank) - _free, cmd line tool_
-* [ ] Variant Analysis
+* [ ] [Variant Analysis] (https://github.com/REGOVAR/REGOVAR/wiki/soft_variantAnalysis)
 * [x] [**VariantTools**](https://github.com/REGOVAR/REGOVAR/wiki/soft_vtools) - _free, cmd line tool_
-* [ ] VarSeq (mail Sacha 22/07/2016)
+* [ ] [VarSeq] (https://github.com/REGOVAR/REGOVAR/wiki/soft_varseq) - (mail Sacha 22/07/2016)
 * [x] [**wAnnovar**] (https://github.com/REGOVAR/REGOVAR/wiki/soft_wannovar) - _free, online tool_
 
 
