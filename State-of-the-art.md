@@ -36,7 +36,6 @@ Below, as a resume of this state of the art, the list of all good ideas found by
 
 <li>Selects automatic (and only) varying the most deleterious<br/>
 <i>Regovar shall only help user to select and filter variant. It should not take the decision for her</i></li>
-</ul>
 
 
 <li>boring setting befor stating<br/>
