@@ -67,15 +67,15 @@ Below, as a resume of this state of the art, the list of all good ideas found by
 * [x] [**Gemini**](https://github.com/REGOVAR/REGOVAR/wiki/soft_gemini) - _free, cmd line_
 * [x] [**Gene.iobio**](https://github.com/REGOVAR/REGOVAR/wiki/soft_geneiobio) - _free, online GUI, online API_
 * [ ] [GenoDiag] - _license fee_ , test gratuit dispo (mail 02/2016)
-* [ ] [Genouest](https://github.com/REGOVAR/REGOVAR/wiki/soft_genouest)
-* [ ] [Knime4Bio] (https://github.com/REGOVAR/REGOVAR/wiki/soft_knime) - _free_
+* [x] [**Genouest**](https://github.com/REGOVAR/REGOVAR/wiki/soft_genouest)
+* [x] [**Knime4Bio**] (https://github.com/REGOVAR/REGOVAR/wiki/soft_knime) - _free_
 * [ ] [Nextgene] (https://github.com/REGOVAR/REGOVAR/wiki/soft_nextgene) - sacha essaye de le faire fonctionner :)
-* [ ] [Polyweb] (https://github.com/REGOVAR/REGOVAR/wiki/soft_polyweb)
+* [x] [**Polyweb**] (https://github.com/REGOVAR/REGOVAR/wiki/soft_polyweb)
 * [ ] [Taverne] (https://github.com/REGOVAR/REGOVAR/wiki/soft_taverne)
 * [ ] [UCSC genome browser] (https://github.com/REGOVAR/REGOVAR/wiki/soft_ucscGenomeBrowser) - _free, online_
 * [x] [**VarAFT**](https://github.com/REGOVAR/REGOVAR/wiki/soft_varaft) - _free, native GUI_
 * [x] [**VaRank**](https://github.com/REGOVAR/REGOVAR/wiki/soft_varank) - _free, cmd line tool_
-* [ ] [**Variant Analysis**] (https://github.com/REGOVAR/REGOVAR/wiki/soft_variantAnalysis) - _license fee, online_
+* [ ] [Variant Analysis] (https://github.com/REGOVAR/REGOVAR/wiki/soft_variantAnalysis) - _license fee, online_
 * [x] [**VariantTools**](https://github.com/REGOVAR/REGOVAR/wiki/soft_vtools) - _free, cmd line tool_
 * [x] [**VarSeq**] (https://github.com/REGOVAR/REGOVAR/wiki/soft_varseq) - _license fee, native GUI_
 * [x] [**wAnnovar**] (https://github.com/REGOVAR/REGOVAR/wiki/soft_wannovar) - _free, online tool_
