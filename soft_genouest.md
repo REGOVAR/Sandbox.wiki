@@ -12,7 +12,7 @@ _Genouest is an online platform that hallow computer biologists (from the North-
 <ul>
   <li>Having a "hub" for computer biologists to share experience and tips</li>
   <li>Status of servers hosted by Genouest</li>
-  <li>Docker configuration </li>
+  <li>Docker configuration that can be use to easily deploye bioinformatics tools/environment</li>
 </ul>
 </td><td valign="top">
 <b>Cons :</b>
