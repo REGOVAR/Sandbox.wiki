@@ -13,6 +13,8 @@ _An extension for Knime for the interpretation of NGS data. Allow user to create
 <ul>
   <li>Powerfull and flexible</li>
   <li>Node editor for the pipeline</li>
+  <li>Preview of the result available at each step (box) in the node editor</li>
+  
 </ul>
 </td><td valign="top">
 <b>Cons :</b>
