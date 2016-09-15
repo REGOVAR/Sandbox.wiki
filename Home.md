@@ -12,7 +12,7 @@ _This project aims to create an open source software for the analysis of genetic
 
 
 **Design of the system**
-* [ ] Architecture 
+* [ ] [Architecture](https://github.com/REGOVAR/REGOVAR/wiki/Architecture)
 * [ ] Specifications
    * [ ] Server
       * [x] [Database model](https://github.com/REGOVAR/REGOVAR/wiki/Database-Model)
